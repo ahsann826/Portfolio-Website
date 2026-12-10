@@ -205,9 +205,9 @@
     "incheon.desc":
       "인천 송도 인천 스타트업파크에서 열린 2026 인천 외국인 창업 경진대회(OASIS)에서 전국 외국인 창업팀 중 <strong>Top 10 파이널리스트</strong>로 선정되어 벤처 심사위원단과 멘토들 앞에서 제품 비전과 사업 전략을 발표했습니다.",
     "resumate.desc":
-      '이력서와 채용 공고의 적합도를 정밀 분석하고 실질적인 개선 피드백을 제공해 서류 합격률을 높이는 AI 플랫폼을 창업하고 구축했습니다 <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="footnote-link">[2]</a>. 핵심 AI 평가 엔진부터 SEO 랜딩 페이지, 요금제, 블로그 섹션까지 제품 전반을 End to End로 설계했습니다.',
+      '이력서와 채용 공고의 적합도를 정밀 분석하고 실질적인 개선 피드백을 제공해 서류 합격률을 높이는 AI 플랫폼을 창업하고 구축했습니다 <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="footnote-link">[3]</a>. 핵심 AI 평가 엔진부터 SEO 랜딩 페이지, 요금제, 블로그 섹션까지 제품 전반을 End to End로 설계했습니다.',
     "covenant.desc":
-      '2024년 8월부터 누적 방문자 10만 명 이상을 기록한 미니멀 워치 스토어프론트를 운영하고 있습니다 <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="footnote-link">[3]</a>. 중국 제조사와의 직접 B2B 제품 소싱 및 단가 협상, 해외 조달, 브랜드 마케팅, 고객 운영 전반을 총괄했습니다.',
+      '2024년 8월부터 누적 방문자 10만 명 이상을 기록한 미니멀 워치 스토어프론트를 운영하고 있습니다 <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="footnote-link">[2]</a>. 중국 제조사와의 직접 B2B 제품 소싱 및 단가 협상, 해외 조달, 브랜드 마케팅, 고객 운영 전반을 총괄했습니다.',
     "dijkstra.desc":
       '전 세계 1,000회 이상의 학술 다운로드를 기록한 Global Scientific Journal (ISSN 2320-9186) 동료 심사 게재 논문입니다 <a href="https://www.globalscientificjournal.com" target="_blank" rel="noopener noreferrer" class="footnote-link">[4]</a>. 대규모 방향 그래프와 현대 라우팅 프로토콜에서 이진 힙과 피보나치 힙 우선순위 큐의 성능을 비교 분석했습니다.',
   };
