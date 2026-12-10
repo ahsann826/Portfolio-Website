@@ -569,7 +569,7 @@
 
   const articles = {
     preplit: `
-      <div class="reader-hero-backdrop" style="background: linear-gradient(180deg, rgba(13,19,38,0.6), rgba(13,19,38,0.45)), url('assets/preplit_banner.jpg?v=2') center / cover no-repeat;">
+      <div class="reader-hero-backdrop" style="background: linear-gradient(180deg, rgba(13,19,38,0.6), rgba(13,19,38,0.45)), url('assets/preplit_banner_hq.png') center / cover no-repeat;">
         <div class="reader-macos-window">
           <div class="reader-macos-bar">
             <span class="macos-dot"></span><span class="macos-dot"></span><span class="macos-dot"></span>
