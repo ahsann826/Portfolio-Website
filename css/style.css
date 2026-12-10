@@ -1225,11 +1225,12 @@ html[lang="ko"] .footer-tagline {
 }
 
 .chapter-meta {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  letter-spacing: 0.09em;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--accentgray);
+  color: #474e68;
   white-space: nowrap;
   padding-bottom: 6px;
 }
@@ -1459,11 +1460,13 @@ html[lang="ko"] .footer-tagline {
 }
 
 .section-eyebrow-meta {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.07em;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--accentgray);
+  line-height: 1.4;
+  color: #3a405a;
 }
 
 .section-headline,
@@ -1604,9 +1607,10 @@ html[lang="ko"] .footer-tagline {
 }
 
 .preplit-tile-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #b91c1c;
 }
@@ -2580,11 +2584,12 @@ html[lang="ko"] .footer-tagline {
 }
 
 .credential-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.09em;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--accentgray);
+  color: #3a405a;
 }
 
 .credential-list {
@@ -3233,13 +3238,13 @@ html[lang="ko"] .footer-tagline {
   }
 
   .chapter-meta {
-    font-size: 10.5px;
+    font-size: 12px;
     padding-bottom: 0;
   }
 
   .section-eyebrow-meta {
-    font-size: 10px;
-    line-height: 1.4;
+    font-size: 12px;
+    line-height: 1.42;
   }
 
   .section-headline,
