@@ -1,1282 +1,1453 @@
-<!DOCTYPE html>
-<html lang="en" class="inter_c15e96cb-module__0bjUvq__variable fraunces_98df96f3-module__EAP5HW__variable geist_mono_42eec60-module__Gb1_vG__variable caveat_bb0912cd-module__pHsbua__variable">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Khan Muhammad Ahsan, Software Engineer &amp; AI Founder</title>
-  <meta name="description" content="The personal portfolio of Khan Muhammad Ahsan — Software Engineer &amp; AI Founder studying at Ajou University." />
-  <meta name="author" content="Khan Muhammad Ahsan" />
-  <meta name="robots" content="index, follow" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Khan Muhammad Ahsan, Software Engineer &amp; AI Founder" />
-  <meta property="og:description" content="The personal portfolio of Khan Muhammad Ahsan — Software Engineer &amp; AI Founder studying at Ajou University." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khan Muhammad Ahsan · Software Engineer &amp; Builder</title>
+  <meta name="description" content="Software engineering &amp; business double major at Ajou University in South Korea (GKS Scholar). Building Preplit, Resumate AI, and thoughtful software systems." />
+  <meta property="og:title" content="Khan Muhammad Ahsan" />
+  <meta property="og:description" content="Software engineering student &amp; builder in Suwon, South Korea." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ahsann826.github.io/Portfolio-Website/" />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
 
-  <!-- Font Preloads -->
-  <link rel="preload" href="_next/static/media/797e433ab948586e-s.p.29207c2f.woff2" as="font" crossorigin="" type="font/woff2" />
-  <link rel="preload" href="_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2" as="font" crossorigin="" type="font/woff2" />
-  <link rel="preload" href="_next/static/media/84585a440835450c-s.p.f66aa07e.woff2" as="font" crossorigin="" type="font/woff2" />
-  <link rel="preload" href="_next/static/media/a85fe84266768609-s.p.e658778d.woff2" as="font" crossorigin="" type="font/woff2" />
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="_next/static/chunks/348c73c4200ac295.css" />
-  <link rel="icon" href="favicon.ico" />
-
-  <!-- Premium Typography -->
+  <!-- Exact Typography Stack matching lelezhang.design: Inter + Geist (matching Untitled Sans) + Compagnon (self-hosted) + Caveat + Miss Fajardose -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cinzel:wght@600;700&family=Geist:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet" />
 
-  <style>
-    @font-face {
-      font-family: 'Outfit';
-      src: url('fonts/Outfit-400.woff2') format('woff2');
-      font-weight: 400;
-      font-style: normal;
-      font-display: block;
-    }
-    @font-face {
-      font-family: 'Outfit';
-      src: url('fonts/Outfit-500.woff2') format('woff2');
-      font-weight: 500;
-      font-style: normal;
-      font-display: block;
-    }
-    @font-face {
-      font-family: 'Outfit';
-      src: url('fonts/Outfit-600.woff2') format('woff2');
-      font-weight: 600;
-      font-style: normal;
-      font-display: block;
-    }
-    @font-face {
-      font-family: 'Helvetica Now Display';
-      src: url('fonts/HelveticaNowDisplay-Medium.woff2') format('woff2');
-      font-weight: 500;
-      font-style: normal;
-      font-display: swap;
-    }
-    :root {
-      /* Exact Ivory & Silk background matching screenshot */
-      --bg-canvas: #FAF7F4;
-      --accent-wine: #94546A;
-      --accent-underline: #691837;
-      --sand-1: #FAF7F4;
-      --sand-2: #F4EFE9;
-      --sand-3: #EDE5DC;
-      --sand-4: #E2D9CE;
-      --sand-5: #D6CBBE;
-      --sand-11: #8E8E93;
-      --sand-12: #1E1B29;
-      --color-surface-background: #FAF7F4;
-      --color-surface-secondary: #FFFFFF;
-      --color-surface-tertiary: #F4EFE9;
-      --color-stroke-secondary: rgba(0, 0, 0, 0.06);
-      --color-stroke-tertiary: rgba(0, 0, 0, 0.03);
-      --color-content-primary: #1E1B29;
-      --color-content-secondary: #515154;
-      --color-content-tertiary: #8E8E93;
-    }
-    html, body {
-      background-color: #FAF7F4 !important;
-      color: #2E2C33;
-      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif !important;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-      scroll-behavior: smooth;
-    }
-    /* Layout containers */
-    .site-container {
-      width: 100%;
-      max-width: 1240px;
-      margin-left: auto;
-      margin-right: auto;
-      padding-left: 16px;
-      padding-right: 16px;
-      box-sizing: border-box;
-    }
-    @media (min-width: 640px) {
-      .site-container {
-        padding-left: 24px;
-        padding-right: 24px;
-      }
-    }
-    @media (min-width: 768px) {
-      .site-container {
-        padding-left: 40px;
-        padding-right: 40px;
-      }
-    }
-    /* Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      width: 100%;
-      background-color: rgba(250, 247, 244, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-    }
-    .site-header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 60px;
-      width: 100%;
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 0 16px;
-      box-sizing: border-box;
-    }
-    @media (min-width: 640px) {
-      .site-header-inner {
-        padding: 0 24px;
-        height: 64px;
-      }
-    }
-    @media (min-width: 768px) {
-      .site-header-inner {
-        padding: 0 40px;
-        height: 68px;
-      }
-    }
-    .header-brand {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 10px !important;
-      text-decoration: none !important;
-      min-width: 0;
-    }
-    .header-avatar {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid rgba(0, 0, 0, 0.08);
-      flex-shrink: 0;
-      transition: transform 0.2s ease;
-    }
-    @media (min-width: 768px) {
-      .header-avatar {
-        width: 42px;
-        height: 42px;
-      }
-    }
-    .header-name {
-      font-family: 'Outfit', sans-serif;
-      font-size: 14px;
-      font-weight: 500;
-      letter-spacing: -0.025em;
-      color: #1A1714;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: opacity 0.2s ease;
-    }
-    @media (min-width: 640px) {
-      .header-name {
-        font-size: 15px;
-      }
-    }
-    .header-brand:hover .header-name {
-      opacity: 0.65;
-    }
-    .connect-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      border-radius: 9999px;
-      padding: 5px 14px;
-      height: 30px;
-      font-size: 12px;
-      font-weight: 500;
-      color: #1E1B29;
-      text-decoration: none;
-      font-family: 'Outfit', sans-serif;
-      background: linear-gradient(180deg, #FFFFFF 0%, #F5F1EC 100%);
-      border: 1px solid rgba(255, 255, 255, 0.95);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 1);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      flex-shrink: 0;
-    }
-    @media (min-width: 640px) {
-      .connect-pill {
-        padding: 6px 18px;
-        height: 34px;
-        font-size: 13px;
-      }
-    }
-    .connect-pill:hover {
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 1);
-    }
-    /* Intro Section */
-    .hero-intro-section {
-      margin-top: 24px;
-      width: 100%;
-    }
-    @media (min-width: 768px) {
-      .hero-intro-section {
-        margin-top: 44px;
-      }
-    }
-    .hero-p1 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 15px;
-      line-height: 1.6;
-      color: #2E2C33;
-      font-weight: 400;
-      margin: 0;
-      letter-spacing: -0.005em;
-      max-width: 1100px;
-    }
-    @media (min-width: 640px) {
-      .hero-p1 {
-        font-size: 16px;
-        line-height: 1.65;
-      }
-    }
-    @media (min-width: 768px) {
-      .hero-p1 {
-        font-size: 17px;
-      }
-    }
-    .hero-p2 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 15px;
-      line-height: 1.6;
-      color: #2E2C33;
-      font-weight: 400;
-      margin-top: 16px;
-      margin-bottom: 0;
-      letter-spacing: -0.005em;
-      max-width: 1100px;
-    }
-    @media (min-width: 640px) {
-      .hero-p2 {
-        font-size: 16px;
-        line-height: 1.65;
-        margin-top: 20px;
-      }
-    }
-    @media (min-width: 768px) {
-      .hero-p2 {
-        font-size: 17px;
-        margin-top: 26px;
-      }
-    }
-    .text-wine-link {
-      color: #94546A;
-      font-weight: 400;
-      text-decoration: none;
-    }
-    .text-wine-link:hover {
-      text-decoration: underline;
-    }
-    .text-wine-span {
-      color: #94546A;
-      font-weight: 400;
-    }
-    /* Navigation Tabs — Floating Pill Bar */
-    .tabs-nav-bar {
-      margin-top: 24px;
-      margin-bottom: 24px;
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding-left: 16px;
-      padding-right: 16px;
-      box-sizing: border-box;
-    }
-    .nav-outer-frame {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0;
-      border: none;
-      border-radius: 9999px;
-      background: transparent;
-      width: 100%;
-      max-width: 280px;
-      box-sizing: border-box;
-    }
-    .tabs-nav-list {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 2px;
-      background: #FFFFFF;
-      border-radius: 9999px;
-      padding: 6px 10px;
-      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.08), 0 3px 10px -2px rgba(0, 0, 0, 0.03);
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .tab-btn {
-      position: relative;
-      cursor: pointer;
-      user-select: none;
-      background: transparent;
-      border: none;
-      padding: 2px 0;
-      margin: 0;
-      font-size: 11px;
-      font-weight: 500;
-      color: #9E9EA7;
-      font-family: 'Outfit', sans-serif;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2px;
-      flex: 1 1 0%;
-      min-width: 0;
-      outline: none;
-    }
-    .tab-btn:active {
-      transform: scale(0.95);
-    }
-    .tab-btn .tab-icon {
-      width: 34px;
-      height: 34px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 10px;
-      background: transparent;
-      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .tab-btn .tab-icon svg {
-      width: 19px;
-      height: 19px;
-      stroke: #9E9EA7;
-      fill: none;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      transition: stroke 0.2s ease;
-    }
-    .tab-btn:hover {
-      color: #52525B;
-    }
-    .tab-btn:hover .tab-icon svg {
-      stroke: #52525B;
-    }
-    /* Active State (matches reference screenshot: black squircle + white icon) */
-    .tab-btn[aria-pressed="true"] {
-      color: #111111;
-      font-weight: 700;
-    }
-    .tab-btn[aria-pressed="true"] .tab-icon {
-      background: #111111;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    }
-    .tab-btn[aria-pressed="true"] .tab-icon svg {
-      stroke: #FFFFFF;
-    }
-
-    /* Responsive Overrides */
-    @media (max-width: 360px) {
-      .tabs-nav-bar {
-        padding-left: 8px;
-        padding-right: 8px;
-      }
-      .tabs-nav-list {
-        padding: 5px 8px;
-        gap: 2px;
-      }
-      .tab-btn {
-        font-size: 10.5px;
-      }
-      .tab-btn .tab-icon {
-        width: 34px;
-        height: 34px;
-        border-radius: 10px;
-      }
-      .tab-btn .tab-icon svg {
-        width: 19px;
-        height: 19px;
-      }
-    }
-    @media (min-width: 640px) {
-      .tabs-nav-bar {
-        margin-top: 36px;
-        margin-bottom: 32px;
-        padding-left: 0;
-        padding-right: 0;
-      }
-      .nav-outer-frame {
-        display: inline-flex;
-        width: auto;
-        max-width: 100%;
-        padding: 16px 24px;
-        border: 1.5px dashed rgba(0, 0, 0, 0.12);
-      }
-      .tabs-nav-list {
-        display: inline-flex;
-        width: auto;
-        gap: 32px;
-        padding: 14px 40px;
-        box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.08), 0 4px 16px -2px rgba(0, 0, 0, 0.03);
-      }
-      .tab-btn {
-        font-size: 13.5px;
-        gap: 5px;
-        min-width: 52px;
-        flex: none;
-      }
-      .tab-btn .tab-icon {
-        width: 44px;
-        height: 44px;
-        border-radius: 14px;
-      }
-      .tab-btn .tab-icon svg {
-        width: 24px;
-        height: 24px;
-      }
-    }
-    
-    /* Showcase */
-    .showcase-banner {
-      margin-top: 32px;
-      width: 100%;
-    }
-    @media (min-width: 768px) {
-      .showcase-banner {
-        margin-top: 42px;
-      }
-    }
-    /* Tactile button active states */
-    .tactile-btn:active {
-      transform: scale(0.98);
-    }
-    .tactile-btn[data-pressed="true"] {
-      transform: scale(0.97);
-    }
-    /* Smooth tab transition */
-    .tab-panel {
-      transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1), transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .tab-panel.hidden {
-      display: none !important;
-    }
-    /* Modern Sleek Connect UI */
-    .connect-container {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      width: 100%;
-    }
-    .connect-hero-card {
-      background: #FFFFFF;
-      border: 1px solid rgba(0, 0, 0, 0.08);
-      border-radius: 20px;
-      padding: 24px;
-      box-shadow: 0 4px 20px -4px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @media (min-width: 640px) {
-      .connect-hero-card {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        padding: 24px 28px;
-      }
-    }
-    .connect-hero-card:hover {
-      border-color: rgba(0, 0, 0, 0.15);
-      box-shadow: 0 10px 30px -6px rgba(0, 0, 0, 0.07);
-    }
-    .connect-icon-box {
-      width: 46px;
-      height: 46px;
-      border-radius: 14px;
-      background: #FAF7F4;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #1E1B29;
-      flex-shrink: 0;
-    }
-    .connect-action-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      border-radius: 9999px;
-      padding: 7px 18px;
-      font-size: 13px;
-      font-weight: 500;
-      text-decoration: none !important;
-      transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
-      cursor: pointer;
-      user-select: none;
-      font-family: 'Outfit', sans-serif;
-    }
-    .connect-action-pill:active {
-      transform: scale(0.97);
-    }
-    .pill-secondary {
-      background: #F4EFE9;
-      color: #2E2C33 !important;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .pill-secondary:hover {
-      background: #EDE5DC;
-      color: #111111 !important;
-    }
-    .pill-primary {
-      background: #1E1B29;
-      color: #FFFFFF !important;
-      border: 1px solid #1E1B29;
-    }
-    .pill-primary:hover {
-      background: #000000;
-      color: #FFFFFF !important;
-    }
-    .pill-wine {
-      background: #94546A;
-      color: #FFFFFF !important;
-      border: 1px solid #94546A;
-    }
-    .pill-wine:hover {
-      background: #7D4659;
-      color: #FFFFFF !important;
-    }
-    .connect-cv-card {
-      background: linear-gradient(135deg, #FFFFFF 0%, #FDFBF9 60%, rgba(148, 84, 106, 0.04) 100%);
-      border: 1px solid rgba(148, 84, 106, 0.28);
-      border-radius: 20px;
-      padding: 22px 24px;
-      box-shadow: 0 4px 18px -4px rgba(148, 84, 106, 0.05);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      text-decoration: none !important;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @media (min-width: 640px) {
-      .connect-cv-card {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        padding: 24px 28px;
-      }
-    }
-    .connect-cv-card:hover {
-      border-color: #94546A;
-      transform: translateY(-1px);
-      box-shadow: 0 10px 28px -6px rgba(148, 84, 106, 0.12);
-    }
-    .cv-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 13px;
-      background: rgba(148, 84, 106, 0.1);
-      border: 1px solid rgba(148, 84, 106, 0.2);
-      color: #94546A;
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-family: 'Outfit', sans-serif;
-    }
-    .connect-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-    @media (min-width: 640px) {
-      .connect-grid-2 {
-        grid-template-columns: 1fr 1fr;
-        gap: 16px;
-      }
-    }
-    .connect-item-card {
-      background: #FFFFFF;
-      border: 1px solid rgba(0, 0, 0, 0.08);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-      text-decoration: none !important;
-      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-    }
-    .connect-item-card:hover {
-      border-color: rgba(0, 0, 0, 0.16);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.06);
-    }
-    .connect-info-card {
-      background: rgba(255, 255, 255, 0.75);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(0, 0, 0, 0.07);
-      border-radius: 18px;
-      padding: 18px 20px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      text-decoration: none !important;
-      transition: all 0.2s ease;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
-    }
-    .connect-info-card:hover {
-      border-color: rgba(0, 0, 0, 0.14);
-      background: #FFFFFF;
-    }
-    .status-badge-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border-radius: 9999px;
-      padding: 5px 14px;
-      background: rgba(16, 185, 129, 0.08);
-      border: 1px solid rgba(16, 185, 129, 0.22);
-      color: #065F46;
-      font-size: 12px;
-      font-weight: 500;
-      width: fit-content;
-      font-family: 'Outfit', sans-serif;
-    }
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10B981;
-      display: inline-block;
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
-    }
-    .work-preview-frame {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: #F0ECE6;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid rgba(0, 0, 0, 0.07);
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
-    }
-    .blog-tag {
-      display: inline-flex;
-      align-items: center;
-      padding: 3px 10px;
-      border-radius: 9999px;
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.01em;
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body class="font-sans antialiased">
+<body>
 
-  <!-- Progressive Blurred Sticky Header -->
-  <header class="site-header">
-    <div class="site-header-inner">
-        <a class="header-brand group" href="index.html" aria-label="Khan Muhammad Ahsan - Home">
-          <img src="assets/avatar.jpg" alt="Khan Muhammad Ahsan" class="header-avatar" />
-          <span class="header-name">Khan Muhammad Ahsan</span>
-        </a>
-      <a href="#connect" id="header-contact-btn" class="connect-pill">
-        <span>Contact Me</span>
-        <span class="text-[11px]">↗</span>
-      </a>
+  <!-- ======================================================================
+       1. FLOATING GLASS CORNER PILLS (CONTACT, LOCATION, CD PLAYER)
+       ====================================================================== -->
+  <header class="site-header" id="site-header" aria-label="Primary navigation">
+    <div class="header-group">
+      <a href="#talk-to-me" class="glass-pill" id="nav-contact-pill" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch-pill" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-switch-btn" data-lang="ko" aria-pressed="false">KR</button>
+      </div>
+    </div>
+
+    <div class="header-group">
+      <span class="glass-pill hide-mobile" id="location-pill" title="Suwon, South Korea (KST)" data-i18n="nav.location">Suwon, KR</span>
+      <button type="button" class="cd-player-pill" id="cd-player-btn" aria-label="Toggle ambient music player" aria-pressed="false">
+        <span class="cd-disc-wrap" aria-hidden="true">
+          <img src="assets/cd_disc.jpg" alt="" class="cd-disc-img" />
+        </span>
+        <span class="cd-info-col">
+          <span class="cd-marquee-mask">
+            <span class="cd-marquee-track" id="cd-marquee-track">
+              <span>click to listen ⸜(｡˃ ᵕ ˂ )⸝*.ﾟ♫⋆｡♪ ₊˚.</span>
+              <span>click to listen ⸜(｡˃ ᵕ ˂ )⸝*.ﾟ♫⋆｡♪ ₊˚.</span>
+            </span>
+          </span>
+          <span class="cd-progress-track">
+            <span class="cd-progress-fill" id="cd-progress-fill"></span>
+          </span>
+        </span>
+      </button>
     </div>
   </header>
 
-  <div class="min-h-screen flex flex-col relative overflow-hidden" style="background-color: #FAF7F4;">
-    <!-- Container for Ambient Silk Ribbon aligning with 1240px grid -->
-    <div class="w-full max-w-[1240px] mx-auto relative pointer-events-none">
-      <img src="assets/ribbon-top-right.png" alt="" class="absolute top-0 right-0 z-0 select-none max-w-[280px] md:max-w-[340px] h-auto hidden sm:block" aria-hidden="true" />
-    </div>
+  <!-- ======================================================================
+       2. HERO + CURATED DRAGGABLE POLAROIDS + TALK 2 ME ATMOSPHERIC STAGE
+       ====================================================================== -->
+  <div id="top" class="hero-and-contact-stage">
+    <div class="atmosphere-backdrop" aria-hidden="true"></div>
 
-    <main class="relative z-10 flex min-h-dvh flex-1 flex-col" style="background-color: transparent;">
-      <div class="w-full flex flex-col mb-[120px]">
+    <section class="hero-section" aria-label="Introduction">
+      <div class="hero-intro">
+        <p data-i18n="hero.greeting">hello there! I'm Khan Ahsan.</p>
+        <p data-i18n-html="hero.bio">
+          24' GKS awardee double majoring in software engineering &amp; business at <a href="https://www.ajou.ac.kr/en/" target="_blank" rel="noopener noreferrer" class="hero-inline-link">Ajou University</a> in South Korea, with 5+ years in software, marketing, and client ventures. Former SWE at Visionrare, Ex Microsoft Learn Student Ambassador, and now building <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="hero-inline-link">Preplit</a> for international students.
+        </p>
+      </div>
 
-        <!-- Intro Section -->
-        <section class="site-container hero-intro-section">
-          <p class="hero-p1">
-            I am a Software engineering student with a strong business acumen and a sharp focus on user experience, currently studying at <a href="https://www.ajou.ac.kr/en/" target="_blank" rel="noopener noreferrer" class="text-wine-link">Ajou University</a> in South Korea under the prestigious <span class="text-wine-span">Global Korea Scholarship</span>.
-          </p>
-          <p class="hero-p2">
-            My dream is to contribute to the world by shipping products that simplify people&#x27;s lives as technology rapidly advances.
-          </p>
-        </section>
+      <!-- 7 Real, Diverse, Draggable Polaroid Cards from Actual Projects & Awards -->
+      <div class="portfolio-cards-container" id="polaroid-stage" aria-label="Draggable portfolio snapshot cards">
+        <button type="button" class="reset-cards-btn" id="reset-cards-btn" title="Reset card stack" data-i18n="hero.tidy">tidy ↺</button>
 
-        <!-- Navigation Tabs Bar — Floating Pill Capsule matching portfolio menu -->
-        <div id="tabs-container" class="tabs-nav-bar">
-          <div class="nav-outer-frame">
-            <nav class="tabs-nav-list" aria-label="Homepage navigation">
-              
-              <!-- 1. Work -->
-              <button type="button" data-tab="work" aria-pressed="true" class="tab-btn">
-                <span class="tab-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2.5" y="7" width="19" height="13" rx="2.5" />
-                    <path d="M8 7V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V7" />
-                    <line x1="10" y1="12" x2="14" y2="12" />
-                  </svg>
-                </span>
-                <span class="tab-label">Work</span>
-              </button>
-
-
-
-
-
-              <!-- 3. Blogs -->
-              <button type="button" data-tab="blogs" aria-pressed="false" class="tab-btn">
-                <span class="tab-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
-                    <path d="M8 7h8"/>
-                    <path d="M8 11h8"/>
-                    <path d="M8 15h5"/>
-                  </svg>
-                </span>
-                <span class="tab-label">Blogs</span>
-              </button>
-
-              <!-- 6. Connect -->
-              <button type="button" data-tab="connect" aria-pressed="false" class="tab-btn">
-                <span class="tab-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-                  </svg>
-                </span>
-                <span class="tab-label">Connect</span>
-              </button>
-
-            </nav>
+        <!-- Card 1 (Far Left): Real Preplit Lecture Buddy Screen -->
+        <div class="draggable-card" data-x="-436" data-y="52" data-rot="-15" data-z="1">
+          <div class="card-container">
+            <div class="card-media card-media-stone">
+              <img src="assets/preplit_phone_buddy.png" alt="Preplit Lecture Buddy live screen" class="card-img-contain" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.1">lecture buddy · 4-hr class ai</div>
           </div>
         </div>
 
-        <!-- ================= TAB 1: WORK ================= -->
-        <section id="tab-panel-work" class="tab-panel relative z-10 mt-7 md:mt-9 w-full max-w-[1240px] mx-auto px-6 md:px-10 overflow-x-hidden">
-          <div class="w-full">
-            <div class="flex flex-col gap-20">
+        <!-- Card 2 (Left Mid): Real Incheon Startup Park Team Photo -->
+        <div class="draggable-card" data-x="-296" data-y="26" data-rot="-6" data-z="2">
+          <div class="card-container">
+            <div class="card-media">
+              <img src="assets/incheon_startup_park.jpg" alt="Team Preplit at Startup Park Incheon — Top 10 Finalist" style="object-position: center 55%;" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.2">top 10 · incheon startup park</div>
+          </div>
+        </div>
 
-              <!-- Project 1: Preplit AI -->
-              <section class="flex flex-col gap-3">
-                <div class="work-preview-frame group">
-                  <img alt="Preplit AI Workspace" loading="eager" class="object-cover absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-[1.015]" src="assets/work_preplit.png" />
-                </div>
-                <div class="px-0 md:px-1.5 pt-4 grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
-                  <div class="flex md:flex-col gap-3 md:gap-2 items-center md:items-start">
-                    <h3 class="text-display">
-                      <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
-                        Preplit AI
-                        <span class="relative inline-block overflow-hidden">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="block transition-transform duration-200 ease-in-out group-hover:translate-x-full group-hover:-translate-y-full"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="absolute inset-0 block transition-transform duration-200 ease-in-out -translate-x-full translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                        </span>
-                      </a>
-                    </h3>
-                    <p class="text-body1 text-content-tertiary">Chief Executive Officer — 2026 – Present</p>
-                  </div>
-                  <div class="flex flex-col items-start gap-5">
-                    <p class="text-body1 text-content-secondary text-balance max-w-[500px] whitespace-pre-line">Architecting and developing an AI-powered education workspace using Next.js, React, TypeScript, Tailwind CSS, and LLM APIs. Features intelligent AI tutoring, note distillation, exam prep tools, and academic productivity workflows with multi-agent pipelines, RAG, and pgvector vector search.</p>
-                    <div class="flex flex-wrap items-center gap-2">
-                      <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full px-[16px] py-[7px] select-none text-body2 font-medium leading-[1.4] whitespace-nowrap transition-[transform,background-color,color] duration-150 bg-surface-secondary text-gray-800 hover:bg-sand-4 active:scale-[0.97] border border-black/[0.06]">
-                        <span>Visit preplitai.com</span>
-                        <span class="text-[11px]">↗</span>
-                      </a>
-                      <span class="text-body2 text-content-tertiary">Next.js · React · TypeScript · AI / RAG</span>
-                    </div>
-                  </div>
-                </div>
-              </section>
+        <!-- Card 3 (Center-Left): Real Covenant & Co. Campaign -->
+        <div class="draggable-card" data-x="-164" data-y="8" data-rot="-16" data-z="5">
+          <div class="card-container">
+            <div class="card-media" style="background:#000000;">
+              <img src="assets/covenant_campaign.jpg" alt="Covenant &amp; Co. Certified Rolex Preowned Campaign" class="card-img-contain" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.3">covenant &amp; co · 100k+ reach</div>
+          </div>
+        </div>
 
-              <!-- Project 2: CampusRank -->
-              <section class="flex flex-col gap-3">
-                <div class="work-preview-frame group">
-                  <img alt="CampusRank Leaderboard" loading="eager" class="object-cover absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-[1.015]" src="assets/work_campusrank.png" />
-                </div>
-                <div class="px-0 md:px-1.5 pt-4 grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
-                  <div class="flex md:flex-col gap-3 md:gap-2 items-center md:items-start">
-                    <h3 class="text-display">
-                      <a href="https://campusrank-ruby.vercel.app" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
-                        CampusRank
-                        <span class="relative inline-block overflow-hidden">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="block transition-transform duration-200 ease-in-out group-hover:translate-x-full group-hover:-translate-y-full"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="absolute inset-0 block transition-transform duration-200 ease-in-out -translate-x-full translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                        </span>
-                      </a>
-                    </h3>
-                    <p class="text-body1 text-content-tertiary">Founder (Side Project) — 2026 – Present</p>
-                  </div>
-                  <div class="flex flex-col items-start gap-5">
-                    <p class="text-body1 text-content-secondary text-balance max-w-[500px] whitespace-pre-line">Developing a real-time global student and university competitive ranking platform using Next.js, React, TypeScript, and Tailwind CSS. Features verifiable student profiles, campus leaderboards, university rankings, and algorithmic competitive scoring.</p>
-                    <div class="flex flex-wrap items-center gap-2">
-                      <a href="https://campusrank-ruby.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full px-[16px] py-[7px] select-none text-body2 font-medium leading-[1.4] whitespace-nowrap transition-[transform,background-color,color] duration-150 bg-surface-secondary text-gray-800 hover:bg-sand-4 active:scale-[0.97] border border-black/[0.06]">
-                        <span>Visit campusrank-ruby.vercel.app</span>
-                        <span class="text-[11px]">↗</span>
-                      </a>
-                      <span class="text-body2 text-content-tertiary">Next.js · TypeScript · Competitive Leaderboard</span>
-                    </div>
-                  </div>
-                </div>
-              </section>
+        <!-- Card 4 (Center Hero): Real Juno & Proactive Lock Screen from preplitai.com -->
+        <div class="draggable-card" data-x="0" data-y="44" data-rot="-2" data-z="8">
+          <div class="card-container">
+            <div class="card-media card-media-stone">
+              <img src="assets/preplit_phone_juno.png" alt="Juno the Korean magpie mascot on Preplit lock screen" class="card-img-contain" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.4">meet juno · preplitai.com</div>
+          </div>
+        </div>
 
-              <!-- Project 3: Resumate -->
-              <section class="flex flex-col gap-3">
-                <div class="work-preview-frame group">
-                  <img alt="Resumate AI Resume Analyzer" loading="eager" class="object-cover absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-[1.015]" src="assets/work_resumate.png" />
-                </div>
-                <div class="px-0 md:px-1.5 pt-4 grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
-                  <div class="flex md:flex-col gap-3 md:gap-2 items-center md:items-start">
-                    <h3 class="text-display">
-                      <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
-                        Resumate
-                        <span class="relative inline-block overflow-hidden">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="block transition-transform duration-200 ease-in-out group-hover:translate-x-full group-hover:-translate-y-full"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="absolute inset-0 block transition-transform duration-200 ease-in-out -translate-x-full translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                        </span>
-                      </a>
-                    </h3>
-                    <p class="text-body1 text-content-tertiary">Founder &amp; Full-Stack Developer — 2026 – Present</p>
-                  </div>
-                  <div class="flex flex-col items-start gap-5">
-                    <p class="text-body1 text-content-secondary text-balance max-w-[500px] whitespace-pre-line">Built an AI platform performing deep resume analysis, ATS compatibility scoring, and actionable feedback to help job seekers maximize interview callback rates. Developed full-stack using Next.js, React, TypeScript, and Tailwind CSS with AI integration for resume evaluation.</p>
-                    <div class="flex flex-wrap items-center gap-2">
-                      <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full px-[16px] py-[7px] select-none text-body2 font-medium leading-[1.4] whitespace-nowrap transition-[transform,background-color,color] duration-150 bg-surface-secondary text-gray-800 hover:bg-sand-4 active:scale-[0.97] border border-black/[0.06]">
-                        <span>Visit resumate-ai-lake.vercel.app</span>
-                        <span class="text-[11px]">↗</span>
-                      </a>
-                      <span class="text-body2 text-content-tertiary">Next.js · React · AI Evaluation · ATS Optimization</span>
-                    </div>
-                  </div>
-                </div>
-              </section>
+        <!-- Card 5 (Right Inner): Real SKKU K-Landing 2026 Excellence Award Photo -->
+        <div class="draggable-card" data-x="164" data-y="14" data-rot="10" data-z="6">
+          <div class="card-container">
+            <div class="card-media">
+              <img src="assets/skku_klanding_award.jpg" alt="SKKU K-Landing Challenge 2026 Excellence Award certificate and board" style="object-position: center 68%;" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.5">skku excellence award · 우수상</div>
+          </div>
+        </div>
 
-              <!-- Project 4: Covenant & Co -->
-              <section class="flex flex-col gap-3">
-                <div class="work-preview-frame group">
-                  <img alt="Covenant & Co Timepieces" loading="eager" class="object-cover absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-[1.015]" src="assets/work_covenant_1.png" />
-                </div>
-                <div class="px-0 md:px-1.5 pt-4 grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
-                  <div class="flex md:flex-col gap-3 md:gap-2 items-center md:items-start">
-                    <h3 class="text-display">
-                      <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
-                        Covenant &amp; Co
-                        <span class="relative inline-block overflow-hidden">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="block transition-transform duration-200 ease-in-out group-hover:translate-x-full group-hover:-translate-y-full"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="absolute inset-0 block transition-transform duration-200 ease-in-out -translate-x-full translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                        </span>
-                      </a>
-                    </h3>
-                    <p class="text-body1 text-content-tertiary">Founder, B2B Product Outsourcing — 2024 – 2026</p>
-                  </div>
-                  <div class="flex flex-col items-start gap-5">
-                    <p class="text-body1 text-content-secondary text-balance max-w-[500px] whitespace-pre-line">Operated a luxury watch e-commerce storefront with 100,000+ all-time visitors, managing end-to-end B2B sourcing, vendor negotiations, quality assurance, and cross-border logistics across China and South Korea.</p>
-                    <div class="flex flex-wrap items-center gap-2">
-                      <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full px-[16px] py-[7px] select-none text-body2 font-medium leading-[1.4] whitespace-nowrap transition-[transform,background-color,color] duration-150 bg-surface-secondary text-gray-800 hover:bg-sand-4 active:scale-[0.97] border border-black/[0.06]">
-                        <span>View @covenantwatch</span>
-                        <span class="text-[11px]">↗</span>
-                      </a>
-                      <span class="text-body2 text-content-tertiary">E-Commerce · B2B Sourcing · 100k+ Visitors</span>
-                    </div>
-                  </div>
-                </div>
-              </section>
+        <!-- Card 6 (Right Mid): Real Ajou University Preplit Campus Screen -->
+        <div class="draggable-card" data-x="298" data-y="48" data-rot="6" data-z="4">
+          <div class="card-container">
+            <div class="card-media card-media-stone">
+              <img src="assets/preplit_phone_campus.png" alt="Preplit Campus screen for Ajou University Suwon" class="card-img-contain" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.6">ajou university · suwon</div>
+          </div>
+        </div>
 
-              <!-- Project 5: Research Publication - Dijkstra's Algorithm -->
-              <section class="flex flex-col gap-3">
-                <div class="work-preview-frame group" style="background: linear-gradient(135deg, #FAF7F4 0%, #EDE5DC 100%); display: flex; align-items: center; justify-content: center; padding: 24px;">
-                  <img alt="Dijkstra Algorithm Research Paper Publication Certificate - Global Scientific Journal" loading="eager" style="max-height: 85%; width: auto; max-width: 90%; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);" class="transition-transform duration-500 group-hover:scale-[1.02]" src="assets/dijkstra_certificate.png" />
-                </div>
-                <div class="px-0 md:px-1.5 pt-4 grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
-                  <div class="flex md:flex-col gap-3 md:gap-2 items-center md:items-start">
-                    <h3 class="text-display">
-                      <a href="assets/dijkstra_certificate.png" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
-                        A Comprehensive Study of Dijkstra&#x27;s Algorithm
-                        <span class="relative inline-block overflow-hidden">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="block transition-transform duration-200 ease-in-out group-hover:translate-x-full group-hover:-translate-y-full"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" class="absolute inset-0 block transition-transform duration-200 ease-in-out -translate-x-full translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"><path stroke="currentColor" stroke-linecap="square" stroke-width="1.2" d="M11.667 4.333 4 12M5.333 4H12v6.667"></path></svg>
-                        </span>
-                      </a>
-                    </h3>
-                    <p class="text-body1 text-content-tertiary">Lead Author &amp; Researcher — Global Scientific Journal (GSJ), 2023</p>
-                  </div>
-                  <div class="flex flex-col items-start gap-5">
-                    <p class="text-body1 text-content-secondary text-balance max-w-[500px] whitespace-pre-line">Published peer-reviewed research paper examining computational complexity, priority queue data structures (binary vs Fibonacci heaps), and performance benchmarks across large-scale directed graphs and modern network routing protocols. Reached over 1,000+ academic downloads worldwide.</p>
-                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
-                      <a href="assets/dijkstra_certificate.png" target="_blank" rel="noopener noreferrer" class="connect-action-pill pill-wine">
-                        <span>View Certificate</span>
-                        <span style="font-size: 11px;">↗</span>
-                      </a>
-                      <a href="https://www.globalscientificjournal.com" target="_blank" rel="noopener noreferrer" class="connect-action-pill pill-secondary">
-                        <span>Journal (GSJ)</span>
-                        <span style="font-size: 11px;">↗</span>
-                      </a>
-                      <span style="display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; background: rgba(16, 185, 129, 0.1); color: #065F46; border: 1px solid rgba(16, 185, 129, 0.25);">
-                        1,000+ Downloads
-                      </span>
-                      <span class="text-body2 text-content-tertiary">ISSN 2320-9186 · Graph Theory</span>
-                    </div>
-                  </div>
-                </div>
-              </section>
+        <!-- Card 7 (Far Right): Real GSJ Dijkstra Research Publication Certificate -->
+        <div class="draggable-card" data-x="434" data-y="24" data-rot="-8" data-z="3">
+          <div class="card-container">
+            <div class="card-media" style="background:#f3f5f8;">
+              <img src="assets/dijkstra_certificate.png" alt="Global Scientific Journal acceptance certificate for Dijkstra's Algorithm research paper" class="card-img-contain" draggable="false" />
+            </div>
+            <div class="card-caption" data-i18n="polaroid.7">published paper · 1k+ downloads</div>
+          </div>
+        </div>
 
-              <!-- Additional Engineering & Systems Archive -->
-              <div class="flex flex-col gap-6 pt-10 border-t border-stroke-secondary">
-                <div class="flex flex-col gap-1">
-                  <h3 class="text-title font-medium">Engineering Foundations &amp; Early Systems</h3>
-                  <p class="text-body2 text-content-tertiary">Backend engineering, distributed automations, and computer vision projects.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  <div class="flex flex-col gap-2.5 p-5 bg-white shadow-xs" style="border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 16px;">
-                    <div class="flex items-center justify-between">
-                      <h4 class="text-title font-medium">VisionRare</h4>
-                      <span class="text-body2 text-content-tertiary">2021</span>
-                    </div>
-                    <p class="text-body2 text-content-tertiary font-medium">Junior Principal Backend Software Engineer</p>
-                    <p class="text-body2 text-content-secondary leading-relaxed">Built and maintained REST APIs, worked on core backend features, and resolved performance bottlenecks in an Agile environment.</p>
-                  </div>
-                  <div class="flex flex-col gap-2.5 p-5 bg-white shadow-xs" style="border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 16px;">
-                    <div class="flex items-center justify-between">
-                      <h4 class="text-title font-medium">Pokémon Automation</h4>
-                      <span class="text-body2 text-content-tertiary">2020</span>
-                    </div>
-                    <p class="text-body2 text-content-tertiary font-medium">Python · OpenCV · PyAutoGUI</p>
-                    <p class="text-body2 text-content-secondary leading-relaxed">Engineered desktop screen-automation &amp; computer-vision tools for Pokémon Revolution Online, automating repetitive workflows for thousands of users.</p>
-                  </div>
-                  <div class="flex flex-col gap-2.5 p-5 bg-white shadow-xs" style="border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 16px;">
-                    <div class="flex items-center justify-between">
-                      <h4 class="text-title font-medium">TextVision OCR</h4>
-                      <span class="text-body2 text-content-tertiary">2019</span>
-                    </div>
-                    <p class="text-body2 text-content-tertiary font-medium">Python · Flask · Azure OCR</p>
-                    <p class="text-body2 text-content-secondary leading-relaxed">Developed a web app that extracts text and structural data from images using Microsoft Azure Computer Vision OCR.</p>
-                  </div>
-                </div>
+      </div>
+    </section>
 
+    <!-- ====================================================================
+         3. TALK 2 ME — SERENE GLASSMORPHIC ENVELOPE (exact lelezhang.design)
+         ==================================================================== -->
+    <section id="talk-to-me" class="talk-section" aria-label="Contact and interactive chat">
+      <div class="envelope-shell">
+        <div class="envelope-top-flap">
+          <h2 class="envelope-title" data-i18n="talk.title">TALK 2 ME</h2>
+        </div>
+
+        <div class="envelope-main-body">
+          <div class="envelope-left-panel" aria-hidden="true"></div>
+          <div class="envelope-right-panel" aria-hidden="true"></div>
+          <div class="envelope-bottom-panel" aria-hidden="true"></div>
+
+          <div class="envelope-messages" id="envelope-messages" aria-live="polite">
+            <div class="chat-row">
+              <img src="assets/avatar.jpg" alt="Ahsan" class="chat-avatar" />
+              <div class="chat-bubble assistant" data-i18n="talk.greeting">hi! what's up?</div>
             </div>
           </div>
-        </section>
 
+          <div class="envelope-bottom-bar">
+            <a href="https://www.linkedin.com/in/khanahsan826/" target="_blank" rel="noopener noreferrer" class="envelope-circle-btn" aria-label="LinkedIn" title="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
 
+            <button type="button" class="envelope-circle-btn" id="copy-email-envelope-btn" aria-label="Copy email address 455ahsankhan@gmail.com" title="Copy 455ahsankhan@gmail.com">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+              <span class="copy-toast" id="copy-toast" data-i18n="talk.copied">copied email!</span>
+            </button>
 
-        <!-- ================= TAB 3: BLOGS ================= -->
-        <section id="tab-panel-blogs" class="tab-panel hidden mt-7 w-full max-w-[1240px] mx-auto px-6 md:px-10">
-          <div class="flex flex-col gap-8 max-w-[760px]">
-            <div class="flex flex-col gap-2">
-              <h2 class="text-display">Blogs &amp; Insights</h2>
-              <p class="text-body1 text-content-secondary">Thoughts on software architecture, artificial intelligence, scaling products, and lessons from building startups.</p>
-            </div>
-
-            <div class="flex flex-col divide-y divide-stroke-secondary">
-
-              <!-- Blog 1 -->
-              <article class="py-6 flex flex-col gap-3 group">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#94546A]/10 text-[#94546A]">
-                      AI Architecture
-                    </span>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-2 text-content-tertiary">
-                      Next.js &amp; pgvector
-                    </span>
-                  </div>
-                  <span class="text-body2 text-content-tertiary">Feb 2026 · 6 min read</span>
-                </div>
-                <h3 class="text-display text-[19px] leading-snug group-hover:text-[#94546A] transition-colors">
-                  <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5">
-                    Building Preplit AI: Architecture of an LLM-Powered Student Workspace
-                    <span class="text-[13px] opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
-                  </a>
-                </h3>
-                <p class="text-body1 text-content-secondary leading-relaxed">
-                  How we structured multi-agent LLM pipelines, prompt distillation, and sub-100ms vector search using pgvector and semantic caching to deliver instant, contextual academic assistance for university students.
-                </p>
-              </article>
-
-              <!-- Blog 2 -->
-              <article class="py-6 flex flex-col gap-3 group">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#94546A]/10 text-[#94546A]">
-                      System Design
-                    </span>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-2 text-content-tertiary">
-                      Competitive Scoring
-                    </span>
-                  </div>
-                  <span class="text-body2 text-content-tertiary">Jan 2026 · 4 min read</span>
-                </div>
-                <h3 class="text-display text-[19px] leading-snug group-hover:text-[#94546A] transition-colors">
-                  <a href="https://campusrank-ruby.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5">
-                    Designing Real-Time University Leaderboards: Inside CampusRank
-                    <span class="text-[13px] opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
-                  </a>
-                </h3>
-                <p class="text-body1 text-content-secondary leading-relaxed">
-                  Constructing a verifiable ranking engine that normalizes student achievements across disparate international grading scales, balancing active campus participation with robust anti-gaming protections.
-                </p>
-              </article>
-
-              <!-- Blog 3 -->
-              <article class="py-6 flex flex-col gap-3 group">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#94546A]/10 text-[#94546A]">
-                      AI / NLP
-                    </span>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-2 text-content-tertiary">
-                      ATS Optimization
-                    </span>
-                  </div>
-                  <span class="text-body2 text-content-tertiary">Nov 2025 · 5 min read</span>
-                </div>
-                <h3 class="text-display text-[19px] leading-snug group-hover:text-[#94546A] transition-colors">
-                  <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5">
-                    Beating the Modern ATS Filter: What Machine Parsers Actually Look For
-                    <span class="text-[13px] opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
-                  </a>
-                </h3>
-                <p class="text-body1 text-content-secondary leading-relaxed">
-                  A breakdown of lexical extraction, vector embeddings, and semantic matching algorithms inside modern Applicant Tracking Systems — and how Resumate provides deterministic feedback to pass algorithmic filters.
-                </p>
-              </article>
-
-              <!-- Blog 4 -->
-              <article class="py-6 flex flex-col gap-3 group">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#94546A]/10 text-[#94546A]">
-                      Operations &amp; Scale
-                    </span>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-2 text-content-tertiary">
-                      B2B Sourcing
-                    </span>
-                  </div>
-                  <span class="text-body2 text-content-tertiary">Sep 2025 · 5 min read</span>
-                </div>
-                <h3 class="text-display text-[19px] leading-snug group-hover:text-[#94546A] transition-colors">
-                  <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5">
-                    Scaling Covenant &amp; Co: What Sourcing Across 3 Countries Taught Me About Systems
-                    <span class="text-[13px] opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
-                  </a>
-                </h3>
-                <p class="text-body1 text-content-secondary leading-relaxed">
-                  Managing international supply chains, manufacturer QA across China and South Korea, and serving over 100,000 visitors. Key reflections on unit economics, vendor reliability, and building digital trust.
-                </p>
-              </article>
-
-              <!-- Blog 5 -->
-              <article class="py-6 flex flex-col gap-3 group">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#94546A]/10 text-[#94546A]">
-                      Computer Science
-                    </span>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-2 text-content-tertiary">
-                      Foundations
-                    </span>
-                  </div>
-                  <span class="text-body2 text-content-tertiary">May 2024 · 7 min read</span>
-                </div>
-                <h3 class="text-display text-[19px] leading-snug group-hover:text-[#94546A] transition-colors">
-                  <span>From First Principles: Memory Layout, Pointers, and Why CS Fundamentals Matter</span>
-                </h3>
-                <p class="text-body1 text-content-secondary leading-relaxed">
-                  In an era dominated by high-level LLM abstractions, why understanding cache locality, memory layout, pointer arithmetic, and algorithmic complexity remains the ultimate competitive edge for software engineers.
-                </p>
-              </article>
-
-            </div>
+            <form class="envelope-input-form" id="envelope-chat-form" autocomplete="off">
+              <input
+                type="text"
+                id="envelope-chat-input"
+                class="envelope-input"
+                placeholder="Chat with me!" data-i18n-placeholder="talk.placeholder"
+                aria-label="Send a message to Ahsan"
+              />
+              <button type="submit" class="envelope-send-btn" aria-label="Send message">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19V5"/>
+                  <path d="m5 12 7-7 7 7"/>
+                </svg>
+              </button>
+            </form>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
+  </div>
 
-        <!-- ================= TAB 4: CONNECT ================= -->
-        <section id="tab-panel-connect" class="tab-panel hidden mt-7 w-full max-w-[1240px] mx-auto px-6 md:px-10">
-          <div class="flex flex-col gap-8 max-w-[760px]">
-            
-            <!-- Header & Status -->
-            <div class="flex flex-col gap-3">
-              <div class="status-badge-pill">
-                <span class="status-dot"></span>
-                <span>Available for innovative projects &amp; engineering leadership</span>
+  <!-- ======================================================================
+       4. WORK & WRITING SHOWCASE (#portfolio-grid)
+       ====================================================================== -->
+  <main id="portfolio-grid" class="work-section">
+    <div class="work-inner">
+      <div class="projects-stack">
+
+        <!-- CHAPTER 01 -->
+        <div class="chapter-divider is-first">
+          <div class="chapter-divider-left">
+            <h2 class="chapter-title" data-i18n="chapter.1.title">Flagship Venture</h2>
+          </div>
+          <span class="chapter-meta" data-i18n="chapter.1.meta">Building Now · 2026</span>
+        </div>
+
+        <!-- ================================================================
+             PROJECT 1: PREPLIT — FLAGSHIP INTRODUCTION WITH REAL BRANDING & SCREENS
+             ================================================================ -->
+        <article class="project-entry" data-categories="product engineering">
+          <div class="preplit-flagship-header">
+            <div class="preplit-brand-bar">
+              <div class="preplit-brand-lockup">
+                <span class="preplit-wordmark-badge">
+                  <img src="assets/preplit_mark_hq.png" alt="Preplit" class="preplit-logo-img" />
+                  <span class="preplit-wordmark-text">Preplit</span>
+                </span>
+                <span class="preplit-flagship-tag" data-i18n="preplit.tag">Flagship · Founder · SKKU Excellence Award</span>
               </div>
-              <h2 class="text-display text-[28px] md:text-[34px] tracking-tight">Connect &amp; Collaborate</h2>
-              <p class="text-body1 text-content-secondary leading-relaxed max-w-[620px]">
-                Whether you want to discuss AI architecture, collaborative ventures, engineering challenges, or explore working together — my inbox is always open.
+              <div class="preplit-header-actions">
+                <button type="button" class="preplit-action-pill subtle" data-open-reader="preplit" data-i18n="preplit.readConcept">read full concept</button>
+                <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="preplit-action-pill primary">
+                  <span>preplitai.com</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="preplit-headline" data-i18n="preplit.headline">Your Korean university life, made easier.</h3>
+
+            <div class="preplit-concept-grid">
+              <p class="project-desc" data-i18n-html="preplit.desc">
+                <strong>Preplit</strong> is the AI study and campus companion I'm building for international students in South Korea
+                <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="footnote-link">[1]</a>.
+                Sitting through fast Korean lectures, translating university notices, and tracking Blackboard deadlines in a second language shouldn't hold great students back. Preplit unites class recording, bilingual EN ↔ 한국어 study notes, proactive AI tutoring through <strong>Juno</strong> (our Korean magpie mascot who brings good news), daily mini games, and translated campus notices in one app.
               </p>
+
+              <div class="preplit-pillars-mini" aria-label="Core Preplit capabilities">
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip1">4 hr Lecture Buddy</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip2">EN ↔ 한국어 Bilingual Notes</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip3">Gold Exam Hints + Timestamps</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip4">Juno Proactive AI</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip5">LMS Screenshot Deadlines</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip6">3 Min Daily Mini Games</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip7">Translated Campus Notices</span>
+                <span class="preplit-pillar-chip" data-i18n="preplit.chip8">Student Group Chats</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 1: Preplit App Promo Banner + Juno Magpie Lock Screen -->
+          <div class="project-bento">
+            <a href="https://preplitai.com" target="_blank" rel="noopener noreferrer" class="bento-tile col-7 preplit-hero-tile" aria-label="Visit Preplit at preplitai.com">
+              <img src="assets/preplit_banner.jpg?v=2" alt="Preplit App for International Students in Korea (www.preplitai.com)" loading="eager" />
+            </a>
+
+            <div class="bento-tile col-5 preplit-stone-tile preplit-juno-tile" style="cursor:pointer;" data-open-reader="preplit" role="button" tabindex="0" aria-label="Read about Juno and Preplit">
+              <div class="preplit-juno-stage">
+                <svg class="preplit-juno-svg" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+                  <path d="M50 85 L12 106 Q8 110 14 111.5 L58 97 Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="3" stroke-linejoin="round"></path>
+                  <path d="M45 92 L19 106" stroke="#2C5D6C" stroke-width="2.4" stroke-linecap="round"></path>
+                  <path d="M61 99 L59 111 M55 111 L63 111 M73 98 L74 111 M70 111 L78 111" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round"></path>
+                  <ellipse cx="64" cy="81" rx="27" ry="21" transform="rotate(-16 64 81)" fill="#0A0A0A"></ellipse>
+                  <circle cx="71" cy="56" r="20" fill="#0A0A0A"></circle>
+                  <ellipse cx="74" cy="88" rx="15" ry="9.5" transform="rotate(-18 74 88)" fill="#FFFFFF"></ellipse>
+                  <path d="M39 81 Q50 70 66 78 Q63 93 47 96 Q39 92 39 81 Z" fill="#1F4250"></path>
+                  <path d="M47 90 L58 87 M45 94 L55 92" stroke="#0A0A0A" stroke-width="1.6" stroke-linecap="round" opacity="0.55"></path>
+                  <path d="M37 80 Q48 66 65 75 Q50 75.5 40 86 Q36 84 37 80 Z" fill="#FFFFFF"></path>
+                  <path d="M87 52 L103 53 L88 58 Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"></path>
+                  <path d="M88 60 L100 66 L87 64 Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"></path>
+                  <path d="M88 58 L99 62 L88 60 Z" fill="#B80624"></path>
+                  <g transform="rotate(-10 69 29)">
+                    <path d="M55.2 31.3 L56.58 44.18 Q69 48.78 81.42 44.18 L82.8 31.3 Z" fill="#91031C"></path>
+                    <path d="M46 29 L69 40.96 L92 29 L92 31.53 L69 43.49 L46 31.53 Z" fill="#91031C"></path>
+                    <path d="M46 29 L69 17.04 L92 29 L69 40.96 Z" fill="#B80624"></path>
+                    <circle cx="69" cy="29" r="2.07" fill="#91031C"></circle>
+                    <path d="M69 29 L88.78 30.61" stroke="#F8D000" stroke-width="1.66" stroke-linecap="round"></path>
+                    <g transform="rotate(26 88.78 30.61)">
+                      <path d="M88.78 30.61 L88.78 44.41" stroke="#F8D000" stroke-width="1.66" stroke-linecap="round"></path>
+                      <path d="M86.48 44.41 L91.08 44.41 L91.89 52.23 L85.68 52.23 Z" fill="#F8D000" stroke="#D9B500" stroke-width="0.64" stroke-linejoin="round"></path>
+                      <circle cx="88.78" cy="44.41" r="1.93" fill="#D9B500"></circle>
+                    </g>
+                  </g>
+                  <circle cx="63" cy="56" r="5.53" fill="#FFFFFF"></circle>
+                  <circle cx="63" cy="56.43" r="3.57" fill="#0A0A0A"></circle>
+                  <circle cx="64.28" cy="55.15" r="1.21" fill="#FFFFFF"></circle>
+                  <circle cx="77" cy="56" r="5.53" fill="#FFFFFF"></circle>
+                  <circle cx="77" cy="56.43" r="3.57" fill="#0A0A0A"></circle>
+                  <circle cx="78.28" cy="55.15" r="1.21" fill="#FFFFFF"></circle>
+                  <path d="M108 22 Q109.6 28.4 116 30 Q109.6 31.6 108 38 Q106.4 31.6 100 30 Q106.4 28.4 108 22 Z" fill="#F8D000" stroke="#D9B500" stroke-width="0.9" stroke-linejoin="round"></path>
+                  <path d="M99 37.6 Q99.88 41.12 103.4 42 Q99.88 42.88 99 46.4 Q98.12 42.88 94.6 42 Q98.12 41.12 99 37.6 Z" fill="#F8D000" stroke="#D9B500" stroke-width="0.9" stroke-linejoin="round"></path>
+                </svg>
+                <img src="assets/preplit_phone_juno.png" alt="Juno proactive lock screen study reminders on Preplit" class="preplit-juno-img" loading="eager" />
+              </div>
+              <div class="preplit-tile-meta">
+                <span class="preplit-tile-eyebrow" data-i18n="preplit.juno.eyebrow">Meet Juno · writes first</span>
+                <div class="preplit-tile-title" data-i18n="preplit.juno.title">Proactive AI companion &amp; LMS screenshot reader</div>
+                <div class="preplit-tile-desc" data-i18n="preplit.juno.desc">Messages you before quizzes and deadlines, cites exact lecture timestamps, and parses Blackboard screenshots without needing your portal password.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2: 3 Real Live App Screens from preplitai.com -->
+          <div class="project-bento">
+            <div class="bento-tile col-4 preplit-stone-tile">
+              <img src="assets/preplit_phone_buddy.png" alt="Preplit Lecture Buddy screen — Data Structures Week 6 recording" class="preplit-phone-img" loading="lazy" />
+              <div class="preplit-tile-meta">
+                <span class="preplit-tile-eyebrow" data-i18n="preplit.s1.eyebrow">01 · In class · Lecture Buddy</span>
+                <div class="preplit-tile-title" data-i18n="preplit.s1.title">Tap record when class starts</div>
+                <div class="preplit-tile-desc" data-i18n="preplit.s1.desc">Records lectures up to 4 hours at a time (or ingests slides &amp; PDFs) and files structured notes straight into each course workspace. Audio deletes immediately after transcription.</div>
+              </div>
             </div>
 
-            <div class="connect-container">
+            <div class="bento-tile col-4 preplit-stone-tile">
+              <img src="assets/preplit_phone_notes.png" alt="Preplit Bilingual Notes screen — Stacks and queues with EN and Korean toggle" class="preplit-phone-img" loading="lazy" />
+              <div class="preplit-tile-meta">
+                <span class="preplit-tile-eyebrow" data-i18n="preplit.s2.eyebrow">02 · After class · Bilingual notes</span>
+                <div class="preplit-tile-title" data-i18n="preplit.s2.title">In your language, the professor's words</div>
+                <div class="preplit-tile-desc" data-i18n="preplit.s2.desc">Instant EN ↔ 한국어 switching with gold highlighted exam hints, exact professor timestamps (12:40), and bilingual key terms (스택 · stack, 큐 · queue).</div>
+              </div>
+            </div>
 
-              <!-- Primary Hero Email Card -->
-              <div class="connect-hero-card group">
-                <div style="display: flex; align-items: center; gap: 16px;">
-                  <div class="connect-icon-box">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <rect width="20" height="16" x="2" y="4" rx="2"/>
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                    </svg>
-                  </div>
-                  <div style="display: flex; flex-direction: column;">
-                    <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #8E8E93;">Direct Email</span>
-                    <span style="font-size: 17px; font-weight: 500; color: #111111; user-select: all; font-family: 'Outfit', sans-serif;">455ahsankhan@gmail.com</span>
-                  </div>
+            <div class="bento-tile col-4 preplit-stone-tile">
+              <img src="assets/preplit_phone_campus.png" alt="Preplit Campus screen — Ajou University notices translated to English" class="preplit-phone-img" loading="lazy" />
+              <div class="preplit-tile-meta">
+                <span class="preplit-tile-eyebrow" data-i18n="preplit.s3.eyebrow">03 · Campus &amp; community</span>
+                <div class="preplit-tile-title" data-i18n="preplit.s3.title">University notices, in English</div>
+                <div class="preplit-tile-desc" data-i18n="preplit.s3.desc">One tap Ajou Portal &amp; Blackboard shortcuts, scholarships and events translated every 30 minutes with original Korean underneath, plus campus feeds &amp; NHIS/ARC group chats.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 02 -->
+        <div class="chapter-divider">
+          <div class="chapter-divider-left">
+            <h2 class="chapter-title" data-i18n="chapter.2.title">Awards &amp; Recognition</h2>
+          </div>
+          <span class="chapter-meta" data-i18n="chapter.2.meta">Startup Competitions · South Korea</span>
+        </div>
+
+        <!-- ================================================================
+             SECTION 1B: K-LANDING GRAND CHALLENGE 2026 EXCELLENCE AWARD (SKKU)
+             ================================================================ -->
+        <article class="project-entry" data-categories="product research">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="skku.eyebrow">Excellence Award (우수상) · Sungkyunkwan University (SKKU)</span>
+            <h3 class="section-headline">
+              <a href="assets/skku_klanding_award.jpg" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="skku.headline">K-Landing Grand Challenge 2026</span>
+                <span class="section-headline-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+          </div>
+          <p class="project-desc" data-i18n-html="skku.desc">
+            Awarded the <strong>Excellence Award (우수상)</strong> at the 2026 K-Landing Challenge IR Demo Day hosted by Sungkyunkwan University Startup Support Group (성균관대학교 창업지원단) and WorkOn on December 2, 2026, pitching <strong>Team Preplit</strong> (Cert. No. 2026-045) to startup evaluators and investors in South Korea.
+          </p>
+
+          <div class="project-bento">
+            <!-- Left 5 cols: High-Resolution Vector Official Certificate (상장) -->
+            <div class="bento-tile col-5 skku-vector-tile skku-cert-tile">
+              <svg class="klanding-vector-svg klanding-cert-svg" viewBox="0 0 420 584" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Official K-Landing Challenge 2026 Excellence Award Certificate (상장) for Team Preplit, Khan Muhammad Ahsan">
+                <defs>
+                  <linearGradient id="certPaper" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fdfcf6"/>
+                    <stop offset="55%" stop-color="#faf7eb"/>
+                    <stop offset="100%" stop-color="#f4efe0"/>
+                  </linearGradient>
+                  <linearGradient id="certGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#dfb74f"/>
+                    <stop offset="50%" stop-color="#c39529"/>
+                    <stop offset="100%" stop-color="#dbb042"/>
+                  </linearGradient>
+                  <!-- Classic Korean certificate gold corner scroll knot -->
+                  <g id="certCornerKnot" fill="none" stroke="url(#certGold)" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22,74 L22,52 C22,35 35,22 52,22 L74,22" stroke-width="2.4"/>
+                    <path d="M28,74 L28,54 C28,39 39,28 54,28 L74,28" stroke-width="1.2"/>
+                    <path d="M25,62 C25,44 44,44 44,25" stroke-width="1.8"/>
+                    <path d="M32,56 C46,56 56,46 56,32" stroke-width="1.4"/>
+                    <path d="M22,52 C34,52 38,44 38,38 C38,32 46,28 52,22" stroke-width="1.6"/>
+                    <circle cx="38" cy="38" r="3" fill="url(#certGold)" stroke="none"/>
+                  </g>
+                </defs>
+
+                <!-- Paper background & crisp outer border -->
+                <rect x="2" y="2" width="416" height="580" fill="url(#certPaper)" stroke="#0f1f4d" stroke-width="3"/>
+
+                <!-- Four deep navy diploma-holder corners -->
+                <polygon points="3,3 54,3 3,54" fill="#0d225c"/>
+                <polygon points="417,3 366,3 417,54" fill="#0d225c"/>
+                <polygon points="3,581 54,581 3,530" fill="#0d225c"/>
+                <polygon points="417,581 366,581 417,530" fill="#0d225c"/>
+
+                <!-- Ornate double gold straight border segments -->
+                <g fill="none" stroke="url(#certGold)">
+                  <!-- Outer frame lines -->
+                  <line x1="74" y1="22" x2="346" y2="22" stroke-width="2.4"/>
+                  <line x1="74" y1="562" x2="346" y2="562" stroke-width="2.4"/>
+                  <line x1="22" y1="74" x2="22" y2="510" stroke-width="2.4"/>
+                  <line x1="398" y1="74" x2="398" y2="510" stroke-width="2.4"/>
+                  <!-- Inner hairline -->
+                  <line x1="74" y1="28" x2="346" y2="28" stroke-width="1.15"/>
+                  <line x1="74" y1="556" x2="346" y2="556" stroke-width="1.15"/>
+                  <line x1="28" y1="74" x2="28" y2="510" stroke-width="1.15"/>
+                  <line x1="392" y1="74" x2="392" y2="510" stroke-width="1.15"/>
+                </g>
+
+                <!-- Four symmetric ornate gold corners -->
+                <use href="#certCornerKnot"/>
+                <use href="#certCornerKnot" transform="translate(420,0) scale(-1,1)"/>
+                <use href="#certCornerKnot" transform="translate(0,584) scale(1,-1)"/>
+                <use href="#certCornerKnot" transform="translate(420,584) scale(-1,-1)"/>
+
+                <!-- Certificate Number -->
+                <text x="52" y="76" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="12" font-weight="600" fill="#1e2028" letter-spacing="0.02em">제2026-045호</text>
+
+                <!-- Main Title: 상 장 -->
+                <text x="210" y="142" text-anchor="middle" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="44" font-weight="700" fill="#111318" letter-spacing="0.48em" dx="10">상장</text>
+
+                <!-- Award Level: 우수상 -->
+                <text x="58" y="200" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="25" font-weight="700" fill="#111318" letter-spacing="0.06em">우수상</text>
+
+                <!-- Recipient Info (Right-aligned) -->
+                <text x="364" y="208" text-anchor="end" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="13.5" font-weight="600" fill="#181a22">팀 명 : Preplit</text>
+                <text x="364" y="232" text-anchor="end" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="13.5" font-weight="600" fill="#181a22">성 명 : Khan Muhammad Ahsan</text>
+
+                <!-- Citation Body -->
+                <g font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="15.4" font-weight="500" fill="#15171f">
+                  <text x="64" y="288" letter-spacing="0.02em">위 사람은 성균관대학교 창업지원단이</text>
+                  <text x="56" y="319" letter-spacing="0.015em">주최 · 주관하는 「K-랜딩 챌린지 프로그램</text>
+                  <text x="56" y="350" letter-spacing="0.01em">IR Demo day」에서 위와 같은 우수한 성적</text>
+                  <text x="56" y="381" letter-spacing="0.015em">을 거두었기에 이 상장을 수여합니다.</text>
+                </g>
+
+                <!-- Issue Date -->
+                <text x="210" y="438" text-anchor="middle" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="15" font-weight="500" fill="#181a22" letter-spacing="0.04em">2026년  12월  2일</text>
+
+                <!-- Issuer Signature Line -->
+                <text x="60" y="502" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="16" font-weight="700" fill="#111318" letter-spacing="0.03em">성균관대학교 창업지원단장  김 경 훈</text>
+
+                <!-- Traditional Red Official Seal (직인) -->
+                <g transform="translate(324, 468)">
+                  <rect x="0" y="0" width="46" height="46" fill="#fcfaf2" fill-opacity="0.65" stroke="#b92226" stroke-width="2.2"/>
+                  <rect x="3.5" y="3.5" width="39" height="39" fill="none" stroke="#b92226" stroke-width="0.9"/>
+                  <!-- Stylized seal-script grid strokes -->
+                  <g stroke="#b92226" stroke-width="1.45" fill="none" stroke-linecap="square">
+                    <path d="M8,9 H18 M13,9 V20 M9,14 H17 M8,20 H18"/>
+                    <path d="M23,9 H38 M26,9 V19 M34,9 V19 M23,14 H38 M26,19 H34"/>
+                    <path d="M8,26 H18 M10,26 V37 M16,26 V37 M10,31 H16 M8,37 H18"/>
+                    <path d="M23,26 H38 M30,26 V37 M25,31 H36 M23,37 H38"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Right 7 cols: High-Resolution Vector Excellence Award Plaque (우수상 IR DEMO DAY) -->
+            <div class="bento-tile col-7 skku-vector-tile skku-plaque-vector-tile">
+              <svg class="klanding-vector-svg klanding-plaque-svg" viewBox="0 0 760 510" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2026 K-Landing Challenge Excellence Award (우수상) IR Demo Day Plaque — Sungkyunkwan University Startup Support Group and WorkOn">
+                <defs>
+                  <radialGradient id="plaqueBg" cx="50%" cy="46%" r="65%">
+                    <stop offset="0%" stop-color="#1d1d21"/>
+                    <stop offset="68%" stop-color="#111114"/>
+                    <stop offset="100%" stop-color="#08080a"/>
+                  </radialGradient>
+                  <linearGradient id="plaqueGold" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fff1b5"/>
+                    <stop offset="32%" stop-color="#f0c85b"/>
+                    <stop offset="68%" stop-color="#c99328"/>
+                    <stop offset="100%" stop-color="#f3d270"/>
+                  </linearGradient>
+                  <linearGradient id="ribbonGold" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#c49027"/>
+                    <stop offset="22%" stop-color="#f6da7e"/>
+                    <stop offset="50%" stop-color="#fff0b3"/>
+                    <stop offset="78%" stop-color="#f0c859"/>
+                    <stop offset="100%" stop-color="#be8a22"/>
+                  </linearGradient>
+                  <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#c99328" stop-opacity="0"/>
+                    <stop offset="18%" stop-color="#e8be52" stop-opacity="0.85"/>
+                    <stop offset="50%" stop-color="#fff0b5" stop-opacity="1"/>
+                    <stop offset="82%" stop-color="#e8be52" stop-opacity="0.85"/>
+                    <stop offset="100%" stop-color="#c99328" stop-opacity="0"/>
+                  </linearGradient>
+                  <filter id="goldEmboss" x="-10%" y="-10%" width="120%" height="130%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.65"/>
+                  </filter>
+                  <!-- Left gold laurel wreath branch -->
+                  <g id="laurelBranch">
+                    <path d="M156,344 Q66,238 166,130" fill="none" stroke="url(#plaqueGold)" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(156.0,344.0) rotate(-164.3) scale(0.78)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(156.0,344.0) rotate(-100.3) scale(0.78)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(139.9,322.8) rotate(-157.8) scale(0.87)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(139.9,322.8) rotate(-93.8) scale(0.87)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(127.6,301.5) rotate(-150.0) scale(0.96)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(127.6,301.5) rotate(-86.0) scale(0.96)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(119.1,280.2) rotate(-141.2) scale(1.02)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(119.1,280.2) rotate(-77.2) scale(1.02)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(114.4,258.9) rotate(-131.5) scale(1.07)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(114.4,258.9) rotate(-67.5) scale(1.07)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(113.5,237.5) rotate(-121.3) scale(1.08)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(113.5,237.5) rotate(-57.3) scale(1.08)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(116.4,216.1) rotate(-111.4) scale(1.07)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(116.4,216.1) rotate(-47.4) scale(1.07)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(123.1,194.6) rotate(-102.2) scale(1.02)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(123.1,194.6) rotate(-38.2) scale(1.02)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(133.6,173.1) rotate(-94.0) scale(0.96)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(133.6,173.1) rotate(-30.0) scale(0.96)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(147.9,151.6) rotate(-87.1) scale(0.87)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(147.9,151.6) rotate(-23.1) scale(0.87)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(166.0,130.0) rotate(-81.2) scale(0.78)"/>
+                    <path d="M0,0 C7,-5.5 18,-4.5 27,0 C18,4.5 7,5.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(166.0,130.0) rotate(-17.2) scale(0.78)"/>
+                    <path d="M0,0 C6,-4.5 16,-3.8 24,0 C16,3.8 6,4.5 0,0 Z" fill="url(#plaqueGold)" transform="translate(166,130) rotate(-38) scale(0.84)"/>
+                  </g>
+                </defs>
+
+                <!-- Obsidian Plaque Surface & Gold Bezel -->
+                <rect x="0" y="0" width="760" height="510" fill="url(#plaqueBg)"/>
+                <rect x="10" y="10" width="740" height="490" fill="none" stroke="#c89a38" stroke-width="1.3" stroke-opacity="0.68"/>
+
+                <!-- Sweeping Corner Accent Curves -->
+                <g fill="none" stroke="#d5a843" stroke-opacity="0.45">
+                  <path d="M10,432 Q72,462 128,500" stroke-width="1.2"/>
+                  <path d="M10,456 Q56,478 96,500" stroke-width="0.9"/>
+                  <path d="M750,432 Q688,462 632,500" stroke-width="1.2"/>
+                  <path d="M750,456 Q704,478 664,500" stroke-width="0.9"/>
+                </g>
+
+                <!-- Shimmering Gold Top Confetti / Glitter -->
+                <g>
+                  <circle cx="101.2" cy="33.7" r="1.6" fill="#fff3be" opacity="0.75"/>
+                  <circle cx="661.2" cy="84.8" r="1.8" fill="#c28e26" opacity="0.23"/>
+                  <circle cx="563.8" cy="42.0" r="1.2" fill="#fff3be" opacity="0.62"/>
+                  <circle cx="224.3" cy="12.7" r="0.9" fill="#c28e26" opacity="0.96"/>
+                  <circle cx="511.3" cy="15.5" r="1.3" fill="#e0b144" opacity="0.96"/>
+                  <circle cx="603.4" cy="103.9" r="1.6" fill="#e0b144" opacity="0.17"/>
+                  <circle cx="79.6" cy="37.0" r="1.3" fill="#e0b144" opacity="0.55"/>
+                  <circle cx="32.1" cy="56.9" r="1.4" fill="#c28e26" opacity="0.46"/>
+                  <circle cx="666.2" cy="38.7" r="2.1" fill="#c28e26" opacity="0.6"/>
+                  <circle cx="305.4" cy="35.7" r="2.1" fill="#c28e26" opacity="0.66"/>
+                  <circle cx="574.6" cy="72.4" r="2.2" fill="#fff3be" opacity="0.35"/>
+                  <circle cx="539.1" cy="27.6" r="1.1" fill="#fff3be" opacity="0.82"/>
+                  <circle cx="472.7" cy="29.8" r="1.6" fill="#e0b144" opacity="0.81"/>
+                  <circle cx="599.5" cy="33.6" r="1.6" fill="#c28e26" opacity="0.76"/>
+                  <circle cx="162.3" cy="74.5" r="0.9" fill="#c28e26" opacity="0.28"/>
+                  <circle cx="602.2" cy="90.5" r="1.4" fill="#c28e26" opacity="0.18"/>
+                  <circle cx="226.3" cy="29.8" r="2.0" fill="#e0b144" opacity="0.68"/>
+                  <circle cx="345.5" cy="97.4" r="2.3" fill="#c28e26" opacity="0.23"/>
+                  <circle cx="702.2" cy="49.1" r="2.2" fill="#f7dc7d" opacity="0.51"/>
+                  <circle cx="561.2" cy="26.2" r="1.5" fill="#fff3be" opacity="0.59"/>
+                  <circle cx="344.3" cy="37.9" r="2.1" fill="#f7dc7d" opacity="0.65"/>
+                  <circle cx="195.4" cy="45.8" r="2.0" fill="#e0b144" opacity="0.66"/>
+                  <circle cx="127.3" cy="20.0" r="1.7" fill="#c28e26" opacity="0.85"/>
+                  <circle cx="360.2" cy="13.3" r="1.7" fill="#e0b144" opacity="0.89"/>
+                  <circle cx="75.8" cy="51.5" r="2.2" fill="#e0b144" opacity="0.57"/>
+                  <circle cx="385.6" cy="24.8" r="1.1" fill="#c28e26" opacity="0.82"/>
+                  <circle cx="24.3" cy="12.8" r="2.1" fill="#e0b144" opacity="0.69"/>
+                  <circle cx="487.1" cy="91.8" r="0.9" fill="#e0b144" opacity="0.2"/>
+                  <circle cx="355.5" cy="45.6" r="1.1" fill="#f7dc7d" opacity="0.58"/>
+                  <circle cx="331.4" cy="21.3" r="1.7" fill="#fff3be" opacity="0.82"/>
+                  <circle cx="414.7" cy="12.1" r="1.8" fill="#fff3be" opacity="0.73"/>
+                  <circle cx="534.4" cy="82.0" r="1.1" fill="#f7dc7d" opacity="0.27"/>
+                  <circle cx="131.4" cy="76.5" r="1.4" fill="#c28e26" opacity="0.3"/>
+                  <circle cx="649.4" cy="24.3" r="1.2" fill="#c28e26" opacity="0.65"/>
+                  <circle cx="356.4" cy="20.7" r="1.6" fill="#e0b144" opacity="0.66"/>
+                  <circle cx="611.4" cy="77.1" r="1.2" fill="#c28e26" opacity="0.36"/>
+                  <circle cx="486.6" cy="26.0" r="2.0" fill="#f7dc7d" opacity="0.82"/>
+                  <circle cx="717.6" cy="22.3" r="1.1" fill="#f7dc7d" opacity="0.77"/>
+                  <circle cx="94.3" cy="57.6" r="1.7" fill="#f7dc7d" opacity="0.48"/>
+                  <circle cx="431.1" cy="39.5" r="1.8" fill="#e0b144" opacity="0.53"/>
+                  <circle cx="84.6" cy="28.1" r="1.0" fill="#e0b144" opacity="0.59"/>
+                  <circle cx="542.8" cy="14.7" r="1.8" fill="#e0b144" opacity="0.82"/>
+                  <circle cx="444.5" cy="12.3" r="2.2" fill="#e0b144" opacity="0.73"/>
+                  <circle cx="60.0" cy="26.3" r="2.2" fill="#c28e26" opacity="0.8"/>
+                  <circle cx="720.7" cy="12.2" r="1.2" fill="#fff3be" opacity="0.78"/>
+                  <circle cx="516.0" cy="40.9" r="2.2" fill="#c28e26" opacity="0.57"/>
+                  <circle cx="458.5" cy="49.8" r="1.8" fill="#e0b144" opacity="0.61"/>
+                  <circle cx="458.9" cy="42.8" r="1.5" fill="#fff3be" opacity="0.63"/>
+                  <circle cx="690.2" cy="24.7" r="2.2" fill="#c28e26" opacity="0.7"/>
+                  <circle cx="657.0" cy="18.4" r="1.4" fill="#fff3be" opacity="0.86"/>
+                  <circle cx="231.4" cy="26.6" r="1.7" fill="#e0b144" opacity="0.59"/>
+                  <circle cx="158.5" cy="12.2" r="2.3" fill="#fff3be" opacity="0.73"/>
+                  <circle cx="100.6" cy="13.2" r="1.4" fill="#e0b144" opacity="0.88"/>
+                  <circle cx="35.1" cy="41.1" r="1.4" fill="#f7dc7d" opacity="0.57"/>
+                  <circle cx="582.5" cy="50.8" r="2.0" fill="#fff3be" opacity="0.46"/>
+                  <circle cx="304.5" cy="17.2" r="1.1" fill="#e0b144" opacity="0.65"/>
+                  <circle cx="410.1" cy="26.7" r="2.2" fill="#fff3be" opacity="0.62"/>
+                  <circle cx="628.6" cy="38.5" r="1.8" fill="#e0b144" opacity="0.73"/>
+                  <circle cx="263.4" cy="35.3" r="1.9" fill="#fff3be" opacity="0.54"/>
+                  <circle cx="473.6" cy="16.7" r="1.0" fill="#f7dc7d" opacity="0.72"/>
+                  <circle cx="692.7" cy="86.8" r="1.5" fill="#f7dc7d" opacity="0.26"/>
+                  <circle cx="425.1" cy="18.2" r="2.1" fill="#c28e26" opacity="0.75"/>
+                  <circle cx="480.3" cy="38.1" r="1.6" fill="#e0b144" opacity="0.69"/>
+                  <circle cx="151.5" cy="46.6" r="1.1" fill="#e0b144" opacity="0.64"/>
+                  <circle cx="609.7" cy="75.0" r="1.9" fill="#f7dc7d" opacity="0.36"/>
+                  <circle cx="75.6" cy="23.6" r="1.9" fill="#fff3be" opacity="0.64"/>
+                  <circle cx="745.1" cy="12.0" r="1.2" fill="#e0b144" opacity="0.95"/>
+                  <circle cx="433.2" cy="95.6" r="1.4" fill="#f7dc7d" opacity="0.24"/>
+                  <circle cx="720.5" cy="12.8" r="1.1" fill="#e0b144" opacity="0.8"/>
+                  <circle cx="152.9" cy="85.6" r="1.3" fill="#f7dc7d" opacity="0.21"/>
+                  <circle cx="726.1" cy="14.8" r="1.9" fill="#c28e26" opacity="0.66"/>
+                  <circle cx="701.5" cy="22.5" r="2.0" fill="#f7dc7d" opacity="0.83"/>
+                  <circle cx="542.5" cy="12.1" r="1.3" fill="#fff3be" opacity="0.73"/>
+                  <circle cx="663.4" cy="34.8" r="2.1" fill="#fff3be" opacity="0.69"/>
+                  <circle cx="630.3" cy="12.3" r="1.3" fill="#f7dc7d" opacity="0.85"/>
+                  <circle cx="106.6" cy="101.1" r="1.6" fill="#fff3be" opacity="0.23"/>
+                  <circle cx="293.0" cy="45.4" r="1.8" fill="#c28e26" opacity="0.53"/>
+                  <circle cx="102.5" cy="35.2" r="2.1" fill="#c28e26" opacity="0.69"/>
+                  <circle cx="685.7" cy="21.9" r="1.0" fill="#c28e26" opacity="0.9"/>
+                  <circle cx="583.5" cy="17.7" r="1.8" fill="#c28e26" opacity="0.69"/>
+                  <circle cx="384.6" cy="21.1" r="2.2" fill="#c28e26" opacity="0.83"/>
+                  <circle cx="309.0" cy="14.4" r="2.0" fill="#e0b144" opacity="0.73"/>
+                  <circle cx="569.5" cy="22.2" r="2.1" fill="#f7dc7d" opacity="0.78"/>
+                  <circle cx="127.0" cy="61.3" r="1.8" fill="#e0b144" opacity="0.37"/>
+                  <circle cx="254.8" cy="13.0" r="1.3" fill="#e0b144" opacity="0.95"/>
+                  <circle cx="120.4" cy="46.5" r="1.2" fill="#fff3be" opacity="0.66"/>
+                  <circle cx="210.1" cy="40.7" r="1.8" fill="#e0b144" opacity="0.58"/>
+                  <circle cx="507.5" cy="21.4" r="1.9" fill="#f7dc7d" opacity="0.89"/>
+                  <circle cx="324.7" cy="49.0" r="1.0" fill="#f7dc7d" opacity="0.51"/>
+                  <circle cx="21.7" cy="39.1" r="1.3" fill="#c28e26" opacity="0.58"/>
+                  <circle cx="623.7" cy="69.9" r="2.1" fill="#fff3be" opacity="0.36"/>
+                  <circle cx="41.4" cy="15.8" r="1.1" fill="#e0b144" opacity="0.92"/>
+                  <circle cx="253.1" cy="66.6" r="1.6" fill="#e0b144" opacity="0.41"/>
+                  <circle cx="71.8" cy="54.5" r="1.7" fill="#fff3be" opacity="0.4"/>
+                  <circle cx="128.1" cy="98.7" r="2.2" fill="#f7dc7d" opacity="0.18"/>
+                  <circle cx="530.4" cy="12.5" r="1.5" fill="#f7dc7d" opacity="0.84"/>
+                  <circle cx="93.1" cy="17.9" r="1.5" fill="#f7dc7d" opacity="0.7"/>
+                  <circle cx="737.5" cy="87.6" r="1.8" fill="#e0b144" opacity="0.2"/>
+                  <circle cx="246.6" cy="31.7" r="1.6" fill="#e0b144" opacity="0.63"/>
+                  <circle cx="40.9" cy="32.6" r="0.9" fill="#e0b144" opacity="0.75"/>
+                  <circle cx="626.3" cy="30.5" r="1.4" fill="#c28e26" opacity="0.69"/>
+                  <circle cx="236.6" cy="41.5" r="2.0" fill="#e0b144" opacity="0.68"/>
+                  <circle cx="732.1" cy="45.3" r="2.1" fill="#e0b144" opacity="0.67"/>
+                  <circle cx="71.1" cy="39.4" r="2.0" fill="#c28e26" opacity="0.68"/>
+                  <circle cx="475.6" cy="90.2" r="0.9" fill="#c28e26" opacity="0.18"/>
+                  <circle cx="385.9" cy="35.9" r="1.6" fill="#e0b144" opacity="0.71"/>
+                  <circle cx="581.9" cy="57.7" r="1.1" fill="#e0b144" opacity="0.5"/>
+                  <circle cx="280.3" cy="49.3" r="1.6" fill="#f7dc7d" opacity="0.58"/>
+                  <circle cx="125.3" cy="38.3" r="2.3" fill="#f7dc7d" opacity="0.68"/>
+                  <circle cx="597.6" cy="69.5" r="1.7" fill="#fff3be" opacity="0.41"/>
+                  <circle cx="219.2" cy="19.3" r="2.0" fill="#e0b144" opacity="0.67"/>
+                  <circle cx="107.7" cy="14.2" r="1.9" fill="#f7dc7d" opacity="0.9"/>
+                  <circle cx="317.0" cy="46.0" r="2.2" fill="#e0b144" opacity="0.66"/>
+                  <circle cx="175.7" cy="23.0" r="1.7" fill="#c28e26" opacity="0.74"/>
+                  <circle cx="127.5" cy="20.7" r="1.9" fill="#fff3be" opacity="0.63"/>
+                  <circle cx="56.6" cy="22.3" r="2.1" fill="#e0b144" opacity="0.81"/>
+                  <circle cx="254.7" cy="12.1" r="1.6" fill="#fff3be" opacity="0.96"/>
+                  <circle cx="323.5" cy="27.9" r="2.1" fill="#f7dc7d" opacity="0.62"/>
+                  <circle cx="498.3" cy="33.0" r="1.4" fill="#c28e26" opacity="0.68"/>
+                  <circle cx="541.9" cy="30.0" r="1.4" fill="#e0b144" opacity="0.62"/>
+                  <circle cx="474.7" cy="28.4" r="2.2" fill="#fff3be" opacity="0.73"/>
+                  <circle cx="657.2" cy="15.5" r="1.2" fill="#e0b144" opacity="0.89"/>
+                  <circle cx="537.2" cy="46.0" r="1.1" fill="#c28e26" opacity="0.49"/>
+                  <circle cx="152.6" cy="94.2" r="2.3" fill="#f7dc7d" opacity="0.17"/>
+                  <circle cx="488.5" cy="88.1" r="1.3" fill="#fff3be" opacity="0.2"/>
+                  <circle cx="362.9" cy="30.0" r="1.3" fill="#f7dc7d" opacity="0.65"/>
+                  <circle cx="92.7" cy="13.6" r="1.2" fill="#c28e26" opacity="0.78"/>
+                  <circle cx="459.5" cy="42.7" r="2.2" fill="#e0b144" opacity="0.63"/>
+                  <circle cx="566.6" cy="97.8" r="1.0" fill="#fff3be" opacity="0.2"/>
+                  <circle cx="609.5" cy="19.2" r="1.0" fill="#c28e26" opacity="0.64"/>
+                  <circle cx="427.1" cy="24.5" r="1.8" fill="#c28e26" opacity="0.76"/>
+                  <circle cx="463.0" cy="37.3" r="1.1" fill="#fff3be" opacity="0.59"/>
+                  <circle cx="91.0" cy="12.6" r="1.6" fill="#fff3be" opacity="0.76"/>
+                  <circle cx="562.2" cy="12.4" r="1.7" fill="#e0b144" opacity="0.72"/>
+                  <circle cx="539.0" cy="19.7" r="1.6" fill="#c28e26" opacity="0.72"/>
+                  <circle cx="519.4" cy="25.4" r="1.6" fill="#c28e26" opacity="0.83"/>
+                  <circle cx="44.2" cy="17.0" r="1.2" fill="#fff3be" opacity="0.7"/>
+                  <circle cx="444.7" cy="42.4" r="1.6" fill="#f7dc7d" opacity="0.48"/>
+                  <circle cx="295.6" cy="12.1" r="1.6" fill="#f7dc7d" opacity="0.72"/>
+                  <circle cx="643.9" cy="20.1" r="2.0" fill="#fff3be" opacity="0.88"/>
+                  <circle cx="402.2" cy="39.5" r="2.0" fill="#f7dc7d" opacity="0.63"/>
+                  <circle cx="348.7" cy="70.8" r="2.0" fill="#fff3be" opacity="0.34"/>
+                  <circle cx="192.8" cy="12.2" r="2.0" fill="#e0b144" opacity="0.73"/>
+                  <circle cx="681.7" cy="12.5" r="1.1" fill="#f7dc7d" opacity="0.97"/>
+                  <circle cx="531.3" cy="47.0" r="1.9" fill="#c28e26" opacity="0.47"/>
+                  <circle cx="416.4" cy="12.1" r="2.2" fill="#c28e26" opacity="0.99"/>
+                  <circle cx="629.5" cy="34.9" r="2.2" fill="#f7dc7d" opacity="0.76"/>
+                  <circle cx="490.1" cy="98.5" r="1.0" fill="#fff3be" opacity="0.17"/>
+                  <circle cx="218.3" cy="12.0" r="1.8" fill="#e0b144" opacity="0.69"/>
+                  <circle cx="66.2" cy="55.6" r="1.7" fill="#f7dc7d" opacity="0.49"/>
+                  <circle cx="376.5" cy="12.2" r="1.4" fill="#c28e26" opacity="0.85"/>
+                  <circle cx="78.0" cy="12.1" r="1.5" fill="#c28e26" opacity="0.86"/>
+                  <circle cx="508.0" cy="14.5" r="1.2" fill="#e0b144" opacity="0.84"/>
+                  <circle cx="306.7" cy="100.9" r="1.8" fill="#fff3be" opacity="0.2"/>
+                  <circle cx="702.3" cy="79.5" r="2.0" fill="#c28e26" opacity="0.32"/>
+                  <circle cx="651.3" cy="13.7" r="2.0" fill="#fff3be" opacity="0.72"/>
+                  <circle cx="115.5" cy="71.8" r="1.0" fill="#c28e26" opacity="0.37"/>
+                  <circle cx="505.1" cy="21.5" r="2.2" fill="#fff3be" opacity="0.64"/>
+                  <circle cx="490.0" cy="16.5" r="1.4" fill="#e0b144" opacity="0.72"/>
+                  <circle cx="449.3" cy="40.9" r="2.3" fill="#fff3be" opacity="0.53"/>
+                  <circle cx="725.8" cy="21.7" r="1.9" fill="#fff3be" opacity="0.82"/>
+                  <circle cx="191.6" cy="31.0" r="2.2" fill="#c28e26" opacity="0.71"/>
+                  <circle cx="96.8" cy="13.2" r="1.8" fill="#c28e26" opacity="0.77"/>
+                  <circle cx="702.3" cy="12.0" r="1.8" fill="#c28e26" opacity="0.98"/>
+                  <circle cx="477.7" cy="12.0" r="1.7" fill="#e0b144" opacity="0.71"/>
+                  <circle cx="338.9" cy="12.3" r="1.4" fill="#c28e26" opacity="0.77"/>
+                  <circle cx="546.8" cy="74.3" r="1.3" fill="#c28e26" opacity="0.36"/>
+                  <circle cx="357.7" cy="79.0" r="1.0" fill="#f7dc7d" opacity="0.29"/>
+                  <circle cx="170.2" cy="55.4" r="1.9" fill="#c28e26" opacity="0.53"/>
+                  <circle cx="178.6" cy="54.5" r="1.4" fill="#f7dc7d" opacity="0.55"/>
+                  <circle cx="295.9" cy="43.6" r="1.8" fill="#e0b144" opacity="0.56"/>
+                  <circle cx="681.6" cy="37.1" r="1.4" fill="#c28e26" opacity="0.58"/>
+                  <circle cx="191.6" cy="34.2" r="1.0" fill="#f7dc7d" opacity="0.69"/>
+                  <circle cx="233.8" cy="77.0" r="1.8" fill="#c28e26" opacity="0.26"/>
+                  <circle cx="554.1" cy="69.5" r="1.6" fill="#c28e26" opacity="0.38"/>
+                  <circle cx="179.3" cy="54.4" r="2.1" fill="#e0b144" opacity="0.56"/>
+                  <circle cx="600.4" cy="74.4" r="1.8" fill="#e0b144" opacity="0.31"/>
+                  <circle cx="563.9" cy="35.8" r="0.9" fill="#c28e26" opacity="0.65"/>
+                  <circle cx="469.9" cy="87.4" r="2.0" fill="#c28e26" opacity="0.22"/>
+                  <circle cx="274.8" cy="61.3" r="1.0" fill="#c28e26" opacity="0.39"/>
+                  <circle cx="466.2" cy="31.1" r="2.0" fill="#f7dc7d" opacity="0.67"/>
+                  <circle cx="287.8" cy="37.8" r="2.3" fill="#c28e26" opacity="0.54"/>
+                  <circle cx="104.1" cy="43.6" r="1.8" fill="#fff3be" opacity="0.69"/>
+                  <circle cx="318.8" cy="20.5" r="2.2" fill="#fff3be" opacity="0.65"/>
+                  <circle cx="571.6" cy="50.3" r="1.5" fill="#fff3be" opacity="0.51"/>
+                  <circle cx="619.2" cy="14.8" r="2.0" fill="#e0b144" opacity="0.93"/>
+                  <circle cx="449.1" cy="13.2" r="1.4" fill="#c28e26" opacity="0.72"/>
+                  <circle cx="709.8" cy="88.5" r="2.2" fill="#c28e26" opacity="0.21"/>
+                  <circle cx="565.6" cy="13.3" r="0.9" fill="#fff3be" opacity="0.82"/>
+                  <circle cx="337.4" cy="12.3" r="1.6" fill="#fff3be" opacity="0.92"/>
+                  <circle cx="312.4" cy="27.5" r="1.0" fill="#f7dc7d" opacity="0.77"/>
+                  <circle cx="324.8" cy="22.2" r="1.1" fill="#e0b144" opacity="0.86"/>
+                  <circle cx="202.9" cy="69.8" r="2.0" fill="#e0b144" opacity="0.39"/>
+                  <circle cx="696.7" cy="12.4" r="2.1" fill="#e0b144" opacity="0.7"/>
+                  <circle cx="247.6" cy="78.7" r="1.3" fill="#f7dc7d" opacity="0.32"/>
+                  <circle cx="400.2" cy="17.1" r="1.7" fill="#c28e26" opacity="0.72"/>
+                  <circle cx="226.4" cy="60.7" r="2.1" fill="#c28e26" opacity="0.39"/>
+                  <circle cx="133.3" cy="71.8" r="1.3" fill="#fff3be" opacity="0.32"/>
+                  <circle cx="652.5" cy="16.9" r="2.2" fill="#e0b144" opacity="0.83"/>
+                  <circle cx="524.3" cy="59.2" r="2.2" fill="#e0b144" opacity="0.39"/>
+                  <circle cx="311.2" cy="27.2" r="1.5" fill="#fff3be" opacity="0.68"/>
+                  <circle cx="728.2" cy="80.6" r="2.3" fill="#c28e26" opacity="0.3"/>
+                  <circle cx="441.7" cy="40.2" r="1.4" fill="#c28e26" opacity="0.67"/>
+                  <circle cx="552.4" cy="68.4" r="2.0" fill="#c28e26" opacity="0.31"/>
+                  <circle cx="355.1" cy="43.8" r="2.1" fill="#fff3be" opacity="0.53"/>
+                  <circle cx="99.0" cy="21.0" r="1.3" fill="#e0b144" opacity="0.71"/>
+                  <circle cx="15.6" cy="15.8" r="1.0" fill="#e0b144" opacity="0.71"/>
+                  <circle cx="698.5" cy="96.6" r="1.7" fill="#fff3be" opacity="0.17"/>
+                  <circle cx="225.6" cy="12.9" r="1.5" fill="#fff3be" opacity="0.71"/>
+                  <circle cx="678.5" cy="68.7" r="1.0" fill="#c28e26" opacity="0.39"/>
+                  <circle cx="40.9" cy="28.5" r="2.1" fill="#e0b144" opacity="0.77"/>
+                  <circle cx="313.4" cy="23.5" r="1.8" fill="#f7dc7d" opacity="0.83"/>
+                  <circle cx="695.3" cy="26.5" r="1.1" fill="#f7dc7d" opacity="0.76"/>
+                  <circle cx="720.9" cy="26.3" r="1.6" fill="#f7dc7d" opacity="0.76"/>
+                  <circle cx="588.2" cy="18.7" r="2.0" fill="#c28e26" opacity="0.87"/>
+                  <circle cx="154.3" cy="97.1" r="1.5" fill="#f7dc7d" opacity="0.21"/>
+                  <circle cx="36.7" cy="12.8" r="1.6" fill="#c28e26" opacity="0.7"/>
+                  <circle cx="722.0" cy="78.6" r="0.9" fill="#fff3be" opacity="0.3"/>
+                  <circle cx="216.4" cy="15.8" r="1.4" fill="#fff3be" opacity="0.68"/>
+                  <circle cx="617.3" cy="12.4" r="1.2" fill="#f7dc7d" opacity="0.86"/>
+                  <circle cx="139.0" cy="14.9" r="1.3" fill="#e0b144" opacity="0.7"/>
+                  <circle cx="444.4" cy="30.9" r="1.2" fill="#e0b144" opacity="0.75"/>
+                </g>
+
+                <!-- 3D Gold Ribbon Banner: 2026 K-LANDING CHALLENGE -->
+                <g transform="translate(0, 6)">
+                  <!-- Ribbon tails -->
+                  <polygon points="214,68 258,68 258,94 214,94 226,81" fill="#a8771b"/>
+                  <polygon points="546,68 502,68 502,94 546,94 534,81" fill="#a8771b"/>
+                  <!-- Fold shadows -->
+                  <polygon points="244,86 258,86 258,94" fill="#6b4809"/>
+                  <polygon points="516,86 502,86 502,94" fill="#6b4809"/>
+                  <!-- Front ribbon body -->
+                  <rect x="244" y="54" width="272" height="32" rx="2" fill="url(#ribbonGold)" filter="url(#goldEmboss)"/>
+                  <text x="380" y="75" text-anchor="middle" font-family="'Inter', 'Geist', sans-serif" font-size="13.5" font-weight="700" fill="#171207" letter-spacing="0.06em">2026 K-LANDING CHALLENGE</text>
+                </g>
+
+                <!-- Symmetric Gold Laurel Wreaths -->
+                <use href="#laurelBranch"/>
+                <use href="#laurelBranch" transform="translate(760,0) scale(-1,1)"/>
+
+                <!-- Center Metallic Gold Typography -->
+                <text x="380" y="156" text-anchor="middle" font-family="'Cinzel', Georgia, serif" font-size="25" font-weight="700" fill="url(#plaqueGold)" letter-spacing="0.11em" filter="url(#goldEmboss)">EXCELLENCE AWARD</text>
+                <text x="380" y="268" text-anchor="middle" font-family="'Noto Serif KR', 'Batang', serif" font-size="102" font-weight="900" fill="url(#plaqueGold)" letter-spacing="0.08em" dx="4" filter="url(#goldEmboss)">우수상</text>
+                <text x="380" y="346" text-anchor="middle" font-family="'Cinzel', Georgia, serif" font-size="40" font-weight="700" fill="url(#plaqueGold)" letter-spacing="0.09em" filter="url(#goldEmboss)">IR DEMO DAY</text>
+
+                <!-- Horizontal Gold Rule -->
+                <rect x="66" y="388" width="628" height="1.6" fill="url(#goldRule)"/>
+
+                <!-- Partner Logo Lockup: SKKU | 창업지원단 | WorkOn -->
+                <g transform="translate(0, 4)">
+                  <!-- 1. SKKU Ginkgo Crest + Wordmark -->
+                  <g transform="translate(120, 412)">
+                    <!-- Circular SKKU emblem -->
+                    <circle cx="21" cy="21" r="19" fill="#0d2b6b"/>
+                    <path d="M21,2 A19,19 0 0,0 13,38.2 C16,30 15,23 23,18 C27,15 31,14 36,12 A19,19 0 0,0 21,2 Z" fill="#6bc048"/>
+                    <path d="M20,10 C18,17 17,24 19,31" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+                    <path d="M24,13 C22,19 21,25 22,30" fill="none" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+                    <text x="48" y="22" font-family="'Noto Serif KR', 'Batang', serif" font-size="20" font-weight="700" fill="#ffffff" letter-spacing="0.03em">성균관대학교</text>
+                    <text x="49" y="35" font-family="'Inter', sans-serif" font-size="7.6" font-weight="500" fill="#d4d7e0" letter-spacing="0.075em">SUNGKYUNKWAN UNIVERSITY</text>
+                  </g>
+
+                  <!-- Divider 1 -->
+                  <line x1="330" y1="412" x2="330" y2="454" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1"/>
+
+                  <!-- 2. 창업지원단 -->
+                  <text x="412" y="440" text-anchor="middle" font-family="'Noto Serif KR', 'Inter', sans-serif" font-size="20" font-weight="600" fill="#ffffff" letter-spacing="0.04em">창업지원단</text>
+
+                  <!-- Divider 2 -->
+                  <line x1="494" y1="412" x2="494" y2="454" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1"/>
+
+                  <!-- 3. WorkOn Mark + Wordmark -->
+                  <g transform="translate(524, 417)">
+                    <path d="M4,4 L4,28 C4,30 7,31 9,28 L14,19 L19,28 C21,31 24,30 24,28 L24,16" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="29" cy="11" r="3" fill="#ffffff"/>
+                    <text x="40" y="27" font-family="'Inter', 'Geist', sans-serif" font-size="23" font-weight="700" fill="#ffffff" letter-spacing="-0.02em">WorkOn</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================================
+             SECTION 1C: TOP 10 AT INCHEON FOREIGN STARTUP COMPETITION 2026
+             ================================================================ -->
+        <article class="project-entry" data-categories="product research">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="incheon.eyebrow">Top 10 Finalist · Incheon Startup Park (Songdo)</span>
+            <h3 class="section-headline">
+              <a href="assets/incheon_startup_park.jpg" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="incheon.headline">Incheon Foreign Startup Competition 2026</span>
+                <span class="section-headline-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+          </div>
+          <p class="project-desc" data-i18n-html="incheon.desc">
+            Selected as a <strong>Top 10 Finalist</strong> at the 2026 Incheon Foreign Startup Competition (OASIS) at Incheon Startup Park in Songdo, competing alongside international founder teams across South Korea and presenting our product vision to ecosystem judges and venture mentors.
+          </p>
+
+          <div class="project-bento">
+            <!-- Left 5 cols: Top 10 Citation Card + Competition Spec Card -->
+            <div class="bento-stack">
+              <div class="bento-tile incheon-plaque-tile">
+                <div class="incheon-plaque-top">
+                  <span data-i18n="incheon.plaque.top1">INCHEON STARTUP PARK</span>
+                  <span data-i18n="incheon.plaque.top2">SONGDO · 2026</span>
                 </div>
-                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                  <button type="button" id="copy-email-btn" onclick="navigator.clipboard.writeText('455ahsankhan@gmail.com'); this.innerHTML='<span>Copied! ✓</span>'; setTimeout(() => this.innerHTML='<svg width=\'14\' height=\'14\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><rect width=\'14\' height=\'14\' x=\'8\' y=\'8\' rx=\'2\' ry=\'2\'/><path d=\'M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\'/></svg><span>Copy</span>', 2000)" class="connect-action-pill pill-secondary">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
-                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
-                    </svg>
-                    <span>Copy</span>
-                  </button>
-                  <a href="mailto:455ahsankhan@gmail.com" class="connect-action-pill pill-primary">
-                    <span>Send Message</span>
-                    <span style="font-size: 11px;">↗</span>
-                  </a>
+                <div>
+                  <div class="incheon-plaque-rank" data-i18n="incheon.plaque.rank">Top 10 Finalist</div>
+                  <p class="skku-plaque-sub" data-i18n="incheon.plaque.sub">
+                    Recognized among the top international startup teams in South Korea at the Incheon Foreign Startup Competition (OASIS).
+                  </p>
+                </div>
+                <div class="skku-plaque-footer">
+                  <span data-i18n="incheon.plaque.foot1">TEAM PREPLIT · INCHEON</span>
+                  <span>2026</span>
                 </div>
               </div>
 
-              <!-- Featured Curriculum Vitae Card -->
-              <a href="cv.html" target="_blank" rel="noopener noreferrer" class="connect-cv-card group">
-                <div style="display: flex; align-items: center; gap: 16px;">
-                  <div class="cv-badge">
-                    CV
-                  </div>
+              <div class="bento-tile">
+                <div class="covenant-spec-tile">
+                  <span style="font-family:var(--font-mono); font-size:11px; color:var(--accentgray); letter-spacing:0.08em;" data-i18n="incheon.venue.eyebrow">VENUE &amp; PROGRAM</span>
                   <div>
-                    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                      <span style="font-size: 17px; font-weight: 600; color: #111111; font-family: 'Outfit', sans-serif;">Curriculum Vitae</span>
-                      <span style="font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 9999px; background: rgba(148, 84, 106, 0.1); color: #94546A;">Academic &amp; Professional</span>
-                    </div>
-                    <p style="font-size: 13px; color: #6E6E73; margin-top: 3px;">Ajou University (GKS Scholar) · Preplit AI · Research Publications &amp; Engineering Roles</p>
+                    <div style="font-family:var(--font-sans); font-size:18px; font-weight:500; color:var(--ink); letter-spacing:-0.015em;" data-i18n="incheon.venue.title">Incheon Startup Park · Songdo</div>
+                    <p style="font-family:var(--font-sans); font-size:13.5px; color:#55596b; margin-top:6px; line-height:1.5;" data-i18n="incheon.venue.desc">
+                      OASIS International Founder Program. Pitched product roadmap and go to market strategy to Korean venture judges.
+                    </p>
+                  </div>
+                  <div class="covenant-route">
+                    <span data-i18n="incheon.venue.foot1">SONGDO, INCHEON</span>
+                    <span>TOP 10 / 2026</span>
                   </div>
                 </div>
-                <div class="connect-action-pill pill-wine" style="align-self: flex-start;">
-                  <span>Open CV</span>
-                  <span style="font-size: 11px;">↗</span>
+              </div>
+            </div>
+
+            <!-- Right 7 cols: Real Team Photo at Startup Park Incheon -->
+            <a href="assets/incheon_startup_park.jpg" target="_blank" rel="noopener noreferrer" class="bento-tile col-7 incheon-team-photo-tile" aria-label="View team photo at Incheon Startup Park">
+              <img src="assets/incheon_startup_park.jpg" alt="Khan Muhammad Ahsan and team at Startup Park Incheon for the 2026 Incheon Foreign Startup Competition" loading="lazy" />
+            </a>
+          </div>
+        </article>
+
+        <!-- CHAPTER 03 -->
+        <div class="chapter-divider">
+          <div class="chapter-divider-left">
+            <h2 class="chapter-title" data-i18n="chapter.3.title">Selected Products &amp; Ventures</h2>
+          </div>
+          <span class="chapter-meta" data-i18n="chapter.3.meta">Shipped Software &amp; Commerce</span>
+        </div>
+
+        <!-- ================================================================
+             PROJECT 2: RESUMATE (Modeled directly on Lele's Fragile: Light Dual-Device Left + 2 Crisp Dark Editorial Posters Right)
+             ================================================================ -->
+        <article class="project-entry" data-categories="product engineering">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="resumate.eyebrow">Founder &amp; Full Stack Developer · AI Resume &amp; ATS Intelligence</span>
+            <h3 class="section-headline">
+              <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>Resumate AI</span>
+                <span class="section-headline-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+          </div>
+          <p class="project-desc" data-i18n-html="resumate.desc">
+            Founded and built an AI platform performing deep resume and job description fit scoring with actionable feedback to raise interview callback rates
+            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="footnote-link">[2]</a>.
+            Designed the full product end to end, including core AI evaluation features, SEO landing page, pricing, and blog sections.
+          </p>
+
+          <div class="project-bento">
+            <!-- Left 7 cols: Bright Minimal Mobile + Desktop UI (exact Fragile left composition) -->
+            <div class="bento-tile col-7">
+              <div class="fragile-ui-stage">
+                <!-- Mobile Preview -->
+                <div class="device-card-light">
+                  <div class="device-brand-row">
+                    <span>Resumate</span>
+                    <span class="device-score-pill" id="ats-score-pill">94%</span>
+                  </div>
+                  <div class="device-dark-cta" data-i18n="resumate.cta">Analyze Resume</div>
+                  <div class="device-field-box">
+                    <span data-i18n="resumate.m1">Format Parse</span>
+                    <strong style="color:#047857;">100%</strong>
+                  </div>
+                  <div class="device-field-box">
+                    <span data-i18n="resumate.m2">Impact Metrics</span>
+                    <strong data-i18n="resumate.m2v">12 found</strong>
+                  </div>
+                  <div class="device-field-box">
+                    <span data-i18n="resumate.m3">Latency</span>
+                    <strong>1.1s</strong>
+                  </div>
+                </div>
+
+                <!-- Desktop Preview -->
+                <div class="device-card-light">
+                  <div class="device-brand-row">
+                    <span id="ats-role-label">Software Engineer Evaluation</span>
+                    <div class="ats-role-switcher">
+                      <button type="button" class="ats-mini-tab is-active" data-ats-role="swe">swe</button>
+                      <button type="button" class="ats-mini-tab" data-ats-role="ai">ai</button>
+                      <button type="button" class="ats-mini-tab" data-ats-role="pm">pm</button>
+                    </div>
+                  </div>
+                  <div class="device-dark-cta" id="ats-cta-bar">Semantic Match · 94 / 100 ATS Ready</div>
+                  <div class="device-field-box">
+                    <span id="ats-role-note">Strong quantified verbs, clean PDF structure &amp; pgvector/Next.js alignment.</span>
+                  </div>
+                  <div style="display:flex; flex-wrap:wrap; gap:5px;" id="ats-tags">
+                    <span class="mini-pastel-pill mint">NEXT.JS ✓</span>
+                    <span class="mini-pastel-pill mint">TYPESCRIPT ✓</span>
+                    <span class="mini-pastel-pill sky">REST APIS ✓</span>
+                    <span class="mini-pastel-pill lavender">VECTOR DB ✓</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 cols: 2 Stacked Razor-Sharp Dark Editorial Posters (exact Fragile right composition) -->
+            <div class="bento-stack">
+              <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile dark-poster-tile" aria-label="Open Resumate AI">
+                <div class="poster-ticket-stack">
+                  <div class="poster-white-ticket">LEXICAL<br/>EXTRACTION</div>
+                  <div class="poster-white-ticket">SEMANTIC<br/>COSINE 0.94</div>
+                </div>
+                <div class="poster-emerald-card">
+                  <div style="font-family:var(--font-mono); font-size:7px; opacity:0.75;">RESUMATE ENGINE</div>
+                  <div class="poster-emerald-title" data-i18n="resumate.poster.title">Parsing CVs from Raw PDF to 96% ATS Match</div>
+                  <div style="font-family:var(--font-mono); font-size:6.5px; opacity:0.7;">NEXT.JS · LLM EVAL</div>
+                </div>
+                <div class="poster-barcode-card">
+                  <div class="poster-barcode-title">ATS VERIFIED</div>
+                  <div class="poster-barcode-lines"></div>
                 </div>
               </a>
 
-              <!-- Social Profiles Grid -->
-              <div class="connect-grid-2">
-
-                <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/khanahsan826/" target="_blank" rel="noopener noreferrer" class="connect-item-card group">
-                  <div style="display: flex; align-items: center; justify-content: space-between;">
-                    <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(0, 119, 181, 0.1); color: #0077B5; display: flex; align-items: center; justify-content: center;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                        <rect width="4" height="12" x="2" y="9"/>
-                        <circle cx="4" cy="4" r="2"/>
-                      </svg>
+              <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile dark-booklet-tile" aria-label="Resumate Spec Sheet">
+                <div class="booklet-spread">
+                  <div class="booklet-kraft">
+                    <div style="font-family:var(--font-hand); font-size:18px; line-height:1;">Resumate</div>
+                    <div>
+                      <div>SCORE: 94/100</div>
+                      <div>TOKENS: 1,420</div>
+                      <div>PARSED: CLEAN</div>
                     </div>
-                    <span style="font-size: 12px; font-weight: 500; color: #8E8E93;">Visit ↗</span>
                   </div>
-                  <div>
-                    <h3 style="font-size: 16px; font-weight: 600; color: #111111; margin: 0; font-family: 'Outfit', sans-serif;">LinkedIn</h3>
-                    <p style="font-size: 13px; font-family: monospace; color: #8E8E93; margin: 2px 0 6px 0;">/in/khanahsan826</p>
-                    <p style="font-size: 13px; color: #515154; margin: 0; line-height: 1.45;">Professional career timeline, startup milestones, and network updates.</p>
-                  </div>
-                </a>
-
-                <!-- GitHub -->
-                <a href="https://github.com/ahsann826" target="_blank" rel="noopener noreferrer" class="connect-item-card group">
-                  <div style="display: flex; align-items: center; justify-content: space-between;">
-                    <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(0, 0, 0, 0.06); color: #111111; display: flex; align-items: center; justify-content: center;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-                        <path d="M9 18c-4.51 2-5-2-7-2"/>
-                      </svg>
+                  <div class="booklet-white">
+                    <div>EVALUATION SPEC</div>
+                    <div class="booklet-mini-grid">
+                      <div class="booklet-mini-cell">LEXICAL</div>
+                      <div class="booklet-mini-cell">EMBED</div>
+                      <div class="booklet-mini-cell">IMPACT</div>
+                      <div class="booklet-mini-cell">FORMAT</div>
                     </div>
-                    <span style="font-size: 12px; font-weight: 500; color: #8E8E93;">Visit ↗</span>
+                    <div style="opacity:0.55;">01 · 02 · 03 · 04</div>
                   </div>
-                  <div>
-                    <h3 style="font-size: 16px; font-weight: 600; color: #111111; margin: 0; font-family: 'Outfit', sans-serif;">GitHub</h3>
-                    <p style="font-size: 13px; font-family: monospace; color: #8E8E93; margin: 2px 0 6px 0;">@ahsann826</p>
-                    <p style="font-size: 13px; color: #515154; margin: 0; line-height: 1.45;">Open source code, personal repositories, and software experiments.</p>
-                  </div>
-                </a>
+                </div>
+              </a>
+            </div>
+          </div>
+        </article>
 
+        <!-- ================================================================
+             PROJECT 3: COVENANT & CO (Editorial Kinfolk Brand Pair)
+             ================================================================ -->
+        <article class="project-entry" data-categories="product">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="covenant.eyebrow">B2B Product Outsourcing · Luxury Timepieces &amp; Global Supply Chain</span>
+            <h3 class="section-headline">
+              <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer">
+                <span>Covenant &amp; Co.</span>
+                <span class="section-headline-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+          </div>
+          <p class="project-desc" data-i18n-html="covenant.desc">
+            Operating a minimalist watch storefront with 100,000+ all time visitors since Aug 2024
+            <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="footnote-link">[3]</a>.
+            Managing end to end B2B product outsourcing, direct vendor negotiations in China, overseas procurement, and full customer operations.
+          </p>
+
+          <div class="project-bento">
+            <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="bento-tile col-7 editorial-photo-tile covenant-campaign-tile" aria-label="View Covenant &amp; Co on Instagram">
+              <img src="assets/covenant_campaign.jpg" alt="Covenant &amp; Co. — Certified Rolex Preowned Program" loading="lazy" />
+            </a>
+
+            <div class="bento-stack">
+              <div class="bento-tile">
+                <div class="covenant-spec-tile">
+                  <span style="font-family:var(--font-mono); font-size:11px; color:var(--accentgray); letter-spacing:0.08em;" data-i18n="covenant.stat.label">ALL-TIME STOREFRONT REACH</span>
+                  <div>
+                    <div class="covenant-big-stat">100,000+</div>
+                    <p style="font-family:var(--font-detail); font-size:15px; color:var(--ink-body); margin-top:8px;" data-i18n="covenant.stat.desc">
+                      Organic visitors across social campaigns and digital storefront launches.
+                    </p>
+                  </div>
+                  <div class="covenant-route">
+                    <span data-i18n="covenant.route.left">SHENZHEN QA</span>
+                    <span>──────►</span>
+                    <span data-i18n="covenant.route.right">SUWON STUDIO</span>
+                  </div>
+                </div>
               </div>
 
-              <!-- Location & Phone Quick Cards -->
-              <div class="connect-grid-2">
+              <a href="https://instagram.com/covenantwatch" target="_blank" rel="noopener noreferrer" class="bento-tile" style="padding:22px 26px; justify-content:space-between;">
+                <span style="font-family:var(--font-sans); font-size:15px; font-weight:500; color:var(--ink);">instagram.com/covenantwatch</span>
+                <span style="font-family:var(--font-mono); font-size:13px; color:var(--slate);" data-i18n="covenant.visit">[visit ↗]</span>
+              </a>
+            </div>
+          </div>
+        </article>
 
-                <!-- Location -->
-                <div class="connect-info-card">
-                  <div class="connect-icon-box" style="width: 40px; height: 40px; border-radius: 12px;">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
-                      <circle cx="12" cy="10" r="3"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <span style="font-size: 11px; font-weight: 600; text-transform: uppercase; color: #8E8E93; letter-spacing: 0.04em;">Location</span>
-                    <p style="font-size: 14px; font-weight: 500; color: #111111; margin: 1px 0 0 0; font-family: 'Outfit', sans-serif;">Suwon, South Korea</p>
-                    <p style="font-size: 12px; color: #8E8E93; margin: 1px 0 0 0;">Ajou University · KST (UTC+9)</p>
+        <!-- CHAPTER 04 -->
+        <div class="chapter-divider">
+          <div class="chapter-divider-left">
+            <h2 class="chapter-title" data-i18n="chapter.4.title">Research &amp; Engineering</h2>
+          </div>
+          <span class="chapter-meta" data-i18n="chapter.4.meta">Publications &amp; Core Systems</span>
+        </div>
+
+        <!-- ================================================================
+             PROJECT 5: DIJKSTRA'S ALGORITHM RESEARCH PUBLICATION
+             ================================================================ -->
+        <article class="project-entry" data-categories="research engineering">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="dijkstra.eyebrow">Published Research · Global Scientific Journal (GSJ) · 1,000+ Downloads</span>
+            <h3 class="section-headline">
+              <a href="assets/dijkstra_certificate.png" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="dijkstra.headline">A Comprehensive Study of Dijkstra's Algorithm</span>
+                <span class="section-headline-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+          </div>
+          <p class="project-desc" data-i18n-html="dijkstra.desc">
+            Peer reviewed publication in Global Scientific Journal (ISSN 2320-9186) with over 1,000+ academic downloads worldwide
+            <a href="https://www.globalscientificjournal.com" target="_blank" rel="noopener noreferrer" class="footnote-link">[4]</a>.
+            Comparing binary vs. Fibonacci heap priority queues across large directed graphs and modern routing protocols.
+          </p>
+
+          <div class="project-bento">
+            <a href="assets/dijkstra_certificate.png" target="_blank" rel="noopener noreferrer" class="bento-tile col-7 latch-window-stage" aria-label="View GSJ Acceptance Certificate">
+              <img src="assets/dijkstra_certificate.png" alt="Global Scientific Journal Acceptance Certificate for Muhammad Ahsan Khan" class="clean-framed-shot contain" loading="lazy" />
+            </a>
+
+            <div class="bento-tile col-5 latch-window-stage">
+              <div class="dijkstra-card">
+                <div class="arena-head">
+                  <span style="font-family:var(--font-mono); font-size:11px; color:var(--accentgray); letter-spacing:0.06em; text-transform:uppercase;" data-i18n="dijkstra.label">shortest path</span>
+                  <button type="button" class="arena-tab is-active" id="run-dijkstra-btn" data-i18n="dijkstra.btn">run dijkstra ▸</button>
+                </div>
+
+                <svg class="dijkstra-svg" viewBox="0 0 320 165" aria-label="Interactive Dijkstra shortest path graph">
+                  <line class="dijkstra-edge" data-edge="A-B" x1="42" y1="84" x2="118" y2="36" />
+                  <line class="dijkstra-edge" data-edge="A-C" x1="42" y1="84" x2="124" y2="128" />
+                  <line class="dijkstra-edge" data-edge="B-C" x1="118" y1="36" x2="124" y2="128" />
+                  <line class="dijkstra-edge" data-edge="B-D" x1="118" y1="36" x2="210" y2="44" />
+                  <line class="dijkstra-edge" data-edge="C-E" x1="124" y1="128" x2="206" y2="126" />
+                  <line class="dijkstra-edge" data-edge="C-D" x1="124" y1="128" x2="210" y2="44" />
+                  <line class="dijkstra-edge" data-edge="D-F" x1="210" y1="44" x2="278" y2="84" />
+                  <line class="dijkstra-edge" data-edge="E-F" x1="206" y1="126" x2="278" y2="84" />
+
+                  <text class="dijkstra-weight" x="72" y="52">4</text>
+                  <text class="dijkstra-weight" x="74" y="118">2</text>
+                  <text class="dijkstra-weight" x="128" y="84">1</text>
+                  <text class="dijkstra-weight" x="162" y="32">5</text>
+                  <text class="dijkstra-weight" x="162" y="142">8</text>
+                  <text class="dijkstra-weight" x="158" y="82">3</text>
+                  <text class="dijkstra-weight" x="248" y="56">2</text>
+                  <text class="dijkstra-weight" x="246" y="118">3</text>
+
+                  <g class="dijkstra-node" data-node="A"><circle cx="42" cy="84" r="15" /><text x="42" y="84">A</text></g>
+                  <g class="dijkstra-node" data-node="B"><circle cx="118" cy="36" r="15" /><text x="118" y="36">B</text></g>
+                  <g class="dijkstra-node" data-node="C"><circle cx="124" cy="128" r="15" /><text x="124" y="128">C</text></g>
+                  <g class="dijkstra-node" data-node="D"><circle cx="210" cy="44" r="15" /><text x="210" y="44">D</text></g>
+                  <g class="dijkstra-node" data-node="E"><circle cx="206" cy="126" r="15" /><text x="206" y="126">E</text></g>
+                  <g class="dijkstra-node" data-node="F"><circle cx="278" cy="84" r="15" /><text x="278" y="84">F</text></g>
+                </svg>
+
+                <div class="arena-head">
+                  <span class="mini-pastel-pill mint" data-i18n="dijkstra.pill">1,000+ DOWNLOADS</span>
+                  <span style="font-family:var(--font-mono); font-size:11px; color:var(--accentgray);" id="dijkstra-status" data-i18n="dijkstra.status">A → C → D → F (cost 7)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================================
+             PROJECT 6: EARLY SYSTEMS & BACKEND FOUNDATIONS
+             ================================================================ -->
+        <article class="project-entry" data-categories="engineering">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="foundations.eyebrow">5+ Years in Software · Backend, Automation &amp; Computer Vision</span>
+            <h3 class="section-headline" data-i18n="foundations.headline">Engineering Foundations</h3>
+          </div>
+          <p class="project-desc" data-i18n="foundations.desc">
+            Production Django REST backends, database query optimization, and OpenCV automation tooling built before university.
+          </p>
+
+          <div class="project-bento">
+            <div class="bento-tile col-4 foundations-card">
+              <div class="foundations-card-head">
+                <h4 data-i18n="foundations.c1.title">Principal Backend Software Engineer</h4>
+                <span class="foundations-card-date" data-i18n="foundations.c1.date">Oct 2021 to Mar 2022</span>
+              </div>
+              <p data-i18n="foundations.c1.desc">Built and maintained web apps using Django REST framework, managed MySQL &amp; MariaDB query optimization, and led cross functional Agile debugging.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name">Visionrare</span>
+                <span class="foundations-org-sub" data-i18n="foundations.c1.sub">Full time</span>
+              </div>
+            </div>
+
+            <div class="bento-tile col-4 foundations-card">
+              <div class="foundations-card-head">
+                <h4 data-i18n="foundations.c2.title">Python Automation Script Developer</h4>
+                <span class="foundations-card-date" data-i18n="foundations.c2.date">2020</span>
+              </div>
+              <p data-i18n="foundations.c2.desc">Built freelance automation scripts for thousands of concurrent players using Python, OpenCV image recognition, PyAutoGUI inputs, and live data scraping.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name">Pokémon Revolution Online</span>
+                <span class="foundations-org-sub" data-i18n="foundations.c2.sub">Freelance</span>
+              </div>
+            </div>
+
+            <div class="bento-tile col-4 foundations-card">
+              <div class="foundations-card-head">
+                <h4 data-i18n="foundations.c3.title">Image Text Extraction Web App</h4>
+                <span class="foundations-card-date" data-i18n="foundations.c3.date">2019</span>
+              </div>
+              <p data-i18n="foundations.c3.desc">Developed a Flask web application extracting structured text from uploaded images using Microsoft Azure Computer Vision OCR.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name">TextVision OCR</span>
+                <span class="foundations-org-sub">Python · Flask</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 05 -->
+        <div class="chapter-divider">
+          <div class="chapter-divider-left">
+            <h2 class="chapter-title" data-i18n="chapter.5.title">Leadership, Education &amp; Writing</h2>
+          </div>
+          <span class="chapter-meta" data-i18n="chapter.5.meta">Background &amp; Essays</span>
+        </div>
+
+        <!-- ================================================================
+             SECTION 6B: LEADERSHIP, EDUCATION, AWARDS & CERTIFICATIONS (LinkedIn)
+             ================================================================ -->
+        <article class="project-entry" data-categories="engineering research product">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="leadership.eyebrow">Community &amp; Credentials · Ajou University · Microsoft · Suwon</span>
+            <h3 class="section-headline" data-i18n="leadership.headline">Leadership, Education &amp; Honors</h3>
+          </div>
+          <p class="project-desc" data-i18n="leadership.desc">
+            Campus representation at Ajou University, developer advocacy with Microsoft, bilingual interpreting in Suwon, and startup &amp; academic honors.
+          </p>
+
+          <!-- Leadership & Community Row -->
+          <div class="project-bento">
+            <div class="bento-tile col-4 foundations-card leadership-card">
+              <div class="leadership-logo-row">
+                <img src="assets/logo_ais.jpg" alt="Ajou University International Student Council logo" class="leadership-logo leadership-logo-square" loading="lazy" />
+              </div>
+              <div class="foundations-card-head">
+                <h4 data-i18n="leadership.c1.title">International Student Council Member</h4>
+                <span class="foundations-card-date" data-i18n="leadership.c1.date">Mar 2026 to Present</span>
+              </div>
+              <p data-i18n="leadership.c1.desc">Elected International Student Council Member representing and advocating for Ajou University's international student body.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name" data-i18n="leadership.c1.org">Ajou University</span>
+                <span class="foundations-org-sub" data-i18n="leadership.c1.sub">Suwon, KR</span>
+              </div>
+            </div>
+
+            <div class="bento-tile col-4 foundations-card leadership-card">
+              <div class="leadership-logo-row">
+                <img src="assets/logo_mlsa.png" alt="Microsoft Learn Student Ambassador logo" class="leadership-logo leadership-logo-badge" loading="lazy" />
+              </div>
+              <div class="foundations-card-head">
+                <h4 data-i18n="leadership.c2.title">Ex Microsoft Learn Student Ambassador</h4>
+                <span class="foundations-card-date" data-i18n="leadership.c2.date">May 2022 to Present</span>
+              </div>
+              <p data-i18n="leadership.c2.desc">Led technical workshops, student developer outreach, public presentations, and cloud and AI learning communities in Islamabad.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name" data-i18n="leadership.c2.org">Microsoft</span>
+                <span class="foundations-org-sub" data-i18n="leadership.c2.sub">Islamabad</span>
+              </div>
+            </div>
+
+            <div class="bento-tile col-4 foundations-card leadership-card">
+              <div class="leadership-logo-row">
+                <img src="assets/logo_suwon_global.png" alt="Suwon Center for International Cooperation logo" class="leadership-logo leadership-logo-wide" loading="lazy" />
+              </div>
+              <div class="foundations-card-head">
+                <h4 data-i18n="leadership.c3.title">Translation Community Volunteer</h4>
+                <span class="foundations-card-date" data-i18n="leadership.c3.date">2023</span>
+              </div>
+              <p data-i18n="leadership.c3.desc">Community volunteer and Korean &amp; English interpreter assisting international residents in Suwon with government documentation and local integration.</p>
+              <div class="foundations-card-org">
+                <span class="foundations-org-name" data-i18n="leadership.c3.org">Suwon Global Center</span>
+                <span class="foundations-org-sub" data-i18n="leadership.c3.sub">Suwon, KR</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education + Awards & Certifications Row -->
+          <div class="project-bento">
+            <div class="bento-tile col-6 credential-bento-pad">
+              <div class="credential-sheet">
+                <div style="display:flex; flex-direction:column; gap:18px;">
+                  <span class="credential-eyebrow" data-i18n="edu.eyebrow">Education</span>
+                  <div class="credential-list">
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="edu.ajou.title">Ajou University</span>
+                        <span class="credential-item-date" data-i18n="edu.ajou.date">2025 to Present</span>
+                      </div>
+                      <div class="credential-item-sub" data-i18n="edu.ajou.sub">B.S. Software Engineering · Double Major in Business Administration · Suwon, South Korea</div>
+                      <div class="edu-scholar-line" data-i18n="edu.ajou.scholar">2024 Global Korea Scholarship (GKS) Awardee</div>
+                    </div>
+
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="edu.fdc.title">Fazaia Degree College</span>
+                        <span class="credential-item-date" data-i18n="edu.fdc.date">Grade: A+</span>
+                      </div>
+                      <div class="credential-item-sub" data-i18n="edu.fdc.sub">Higher Secondary Education, Pre Engineering</div>
+                    </div>
                   </div>
                 </div>
 
-                <!-- Direct Phone -->
-                <a href="tel:+821066513148" class="connect-info-card group" style="justify-content: space-between;">
-                  <div style="display: flex; align-items: center; gap: 14px;">
-                    <div class="connect-icon-box" style="width: 40px; height: 40px; border-radius: 12px;">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                      </svg>
+                <div class="languages-premium-block">
+                  <span class="credential-eyebrow" data-i18n="edu.lang.eyebrow">Languages</span>
+                  <div class="languages-grid">
+                    <div class="language-stat">
+                      <span class="language-name" data-i18n="edu.lang.en">English</span>
+                      <span class="language-level">IELTS 8.0</span>
                     </div>
-                    <div>
-                      <span style="font-size: 11px; font-weight: 600; text-transform: uppercase; color: #8E8E93; letter-spacing: 0.04em;">Direct Line</span>
-                      <p style="font-size: 14px; font-weight: 500; font-family: monospace; color: #111111; margin: 1px 0 0 0;">+82 10-6651-3148</p>
-                      <p style="font-size: 12px; color: #8E8E93; margin: 1px 0 0 0;">Call / WhatsApp</p>
+                    <div class="language-stat">
+                      <span class="language-name" data-i18n="edu.lang.ko">Korean</span>
+                      <span class="language-level">TOPIK 4</span>
+                    </div>
+                    <div class="language-stat">
+                      <span class="language-name" data-i18n="edu.lang.ur">Urdu</span>
+                      <span class="language-level" data-i18n="edu.lang.urLevel">Native</span>
                     </div>
                   </div>
-                  <span style="font-size: 12px; font-weight: 500; color: #8E8E93;">Call ↗</span>
-                </a>
-
+                </div>
               </div>
+            </div>
 
+            <div class="bento-tile col-6 credential-bento-pad">
+              <div class="credential-sheet">
+                <div style="display:flex; flex-direction:column; gap:16px;">
+                  <span class="credential-eyebrow" data-i18n="honors.eyebrow">Honors &amp; Certifications</span>
+                  <div class="credential-list">
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="honors.h1.title">K-Landing Grand Challenge 2026 Excellence Award</span>
+                        <span class="credential-item-date" data-i18n="honors.h1.date">Dec 2026</span>
+                      </div>
+                      <div class="credential-item-sub" data-i18n="honors.h1.sub">Sungkyunkwan University (SKKU) · Startups &amp; Startup Development</div>
+                    </div>
+
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="honors.h2.title">Top 10 · Incheon Foreign Startup Competition 2026</span>
+                        <span class="credential-item-date" data-i18n="honors.h2.date">2026</span>
+                      </div>
+                      <div class="credential-item-sub" data-i18n="honors.h2.sub">Incheon Startup Park (Songdo) · OASIS International Founders</div>
+                    </div>
+
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="honors.h3.title">CS50: Computer Science</span>
+                        <span class="credential-item-date" data-i18n="honors.h3.date">Harvard Online</span>
+                      </div>
+                      <div class="credential-item-sub" data-i18n="honors.h3.sub">Foundational algorithms, C, Python, SQL &amp; web systems</div>
+                    </div>
+
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="honors.h4.title">Microsoft Technical Exam AI-900</span>
+                        <span class="credential-item-date">Microsoft</span>
+                      </div>
+                      <div class="credential-item-sub">Microsoft Azure AI Fundamentals</div>
+                    </div>
+
+                    <div class="credential-item">
+                      <div class="credential-item-top">
+                        <span class="credential-item-title" data-i18n="honors.h5.title">Dijkstra's Algorithm Research Paper</span>
+                        <span class="credential-item-date" data-i18n="honors.h5.date">1,000+ downloads</span>
+                      </div>
+                      <div class="credential-item-sub">Global Science Research Journals (GSJ) · ISSN 2320-9186</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </section>
+        </article>
+
+        <!-- ================================================================
+             SECTION 7: WRITING & NOTES (Opens /chat-explorations-style Reader)
+             ================================================================ -->
+        <article class="project-entry" data-categories="writing research">
+          <div class="section-header-block">
+            <span class="section-eyebrow-meta" data-i18n="writing.eyebrow">Writing &amp; Essays · AI Systems, Architecture &amp; Operations</span>
+            <h3 class="section-headline" data-i18n="writing.headline">Sketches &amp; Notes on Building</h3>
+          </div>
+          <p class="project-desc" data-i18n="writing.desc">
+            Essays on LLM workspaces, competitive ranking algorithms, ATS parsers, international supply chains, and computer science fundamentals.
+          </p>
+
+          <div class="notes-list">
+            <button type="button" class="note-row" data-open-reader="preplit">
+              <span class="note-date" data-i18n="writing.n1.date">feb 2026</span>
+              <div>
+                <div class="note-title" data-i18n="writing.n1.title">Building Preplit: Designing an AI Study &amp; Campus Companion in Korea</div>
+                <div class="note-excerpt" data-i18n="writing.n1.excerpt">Combining 4 hour Lecture Buddy recording, EN ↔ 한국어 bilingual notes, Juno proactive AI, and translated campus notices.</div>
+              </div>
+              <span class="note-link" data-i18n="writing.n1.link">[read ↗]</span>
+            </button>
+
+            <button type="button" class="note-row" data-open-reader="resumate">
+              <span class="note-date" data-i18n="writing.n2.date">nov 2025</span>
+              <div>
+                <div class="note-title" data-i18n="writing.n2.title">Beating the Modern ATS Filter: What Machine Parsers Actually Look For</div>
+                <div class="note-excerpt" data-i18n="writing.n2.excerpt">A breakdown of lexical extraction, vector embeddings, and semantic matching inside modern Applicant Tracking Systems.</div>
+              </div>
+              <span class="note-link" data-i18n="writing.n2.link">[read ↗]</span>
+            </button>
+
+            <button type="button" class="note-row" data-open-reader="covenant">
+              <span class="note-date" data-i18n="writing.n3.date">sep 2025</span>
+              <div>
+                <div class="note-title" data-i18n="writing.n3.title">Scaling Covenant &amp; Co: What Sourcing Across 3 Countries Taught Me</div>
+                <div class="note-excerpt" data-i18n="writing.n3.excerpt">International supply chains, factory QA across China and South Korea, and serving 100,000+ visitors with digital trust.</div>
+              </div>
+              <span class="note-link" data-i18n="writing.n3.link">[read ↗]</span>
+            </button>
+
+            <a href="cv.html" target="_blank" rel="noopener noreferrer" class="note-row">
+              <span class="note-date" data-i18n="writing.n4.date">may 2024</span>
+              <div>
+                <div class="note-title" data-i18n="writing.n4.title">From First Principles: Memory Layout, Pointers, and Why CS Fundamentals Matter</div>
+                <div class="note-excerpt" data-i18n="writing.n4.excerpt">Why cache locality, memory layout, and algorithmic complexity remain an engineer's strongest edge in an LLM era.</div>
+              </div>
+              <span class="note-link" data-i18n="writing.n4.link">[cv ↗]</span>
+            </a>
+          </div>
+        </article>
 
       </div>
+    </div>
+  </main>
 
-      <!-- Footer -->
-      <footer class="flex w-full flex-col max-w-[1240px] mx-auto px-6 md:px-10">
-        <div class="text-gray-800 flex flex-col gap-8 border-t border-stroke-secondary py-8 md:flex-row md:items-start md:justify-between">
-          <div class="flex gap-2">
-            <a class="text-title" href="index.html">Khan Muhammad Ahsan</a>
-            <p class="text-body2 text-content-tertiary">© 2026</p>
-          </div>
-          <nav aria-label="Footer links" class="flex flex-col items-start gap-3 md:flex-row md:flex-wrap md:items-center md:justify-end md:gap-x-5">
-            <a href="cv.html" class="text-body1 font-medium underline decoration-content-decoration underline-offset-3 hover:decoration-content-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-inverse">Curriculum Vitae</a>
-            <a href="mailto:455ahsankhan@gmail.com" class="text-body1 font-medium underline decoration-content-decoration underline-offset-3 hover:decoration-content-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-inverse">Email</a>
-            <a href="https://github.com/ahsann826" target="_blank" rel="noopener noreferrer" class="text-body1 font-medium underline decoration-content-decoration underline-offset-3 hover:decoration-content-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-inverse">Github</a>
-            <a href="https://www.linkedin.com/in/khanahsan826/" target="_blank" rel="noopener noreferrer" class="text-body1 font-medium underline decoration-content-decoration underline-offset-3 hover:decoration-content-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-inverse">LinkedIn</a>
-          </nav>
-        </div>
-      </footer>
-    </main>
+  <!-- ======================================================================
+       5. CASE STUDY / ESSAY READER OVERLAY (Modeled on /pearl & /chat-explorations)
+       ====================================================================== -->
+  <div class="reader-overlay" id="reader-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div id="reader-content"></div>
+    <button type="button" class="reader-close-pill" id="reader-close-btn" data-i18n="reader.back">back to portfolio</button>
   </div>
 
-  <!-- Floating Back to top Button -->
-  <button id="back-to-top" type="button" style="border:2px solid transparent;background-image:linear-gradient(180deg, #ededed 0%, #cccccc 75%, #c2c2c2 100%), linear-gradient(180deg, #ffffff 0%, #bdbdbd 30%, #e1e1e1 100%);background-origin:padding-box, border-box;background-clip:padding-box, border-box;box-shadow:0px 0px 0px 0.5px rgba(0,0,0,0.25),0px 1px 2px -1px rgba(0,0,0,0.06),0px 2px 4px 0px rgba(0,0,0,0.04)" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 inline-flex items-center justify-center gap-1 rounded-full px-[16px] py-[6px] select-none text-body2 font-medium leading-[1.4] whitespace-nowrap transition-all duration-200 text-[#4a4a47] bg-no-repeat hover:brightness-[1.04] active:scale-[0.97] opacity-0 pointer-events-none">
-    <span class="bg-gradient-to-b from-[#75756f] to-[#4a4a47] bg-clip-text text-transparent">Back to top</span>
-    <span aria-hidden="true" class="inline-flex size-3.5 shrink-0 items-center justify-center">↑</span>
-  </button>
+  <!-- ======================================================================
+       6. FOOTER — MINIMAL ARCHITECTURAL OBSIDIAN BLACK FOOTER
+       ====================================================================== -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-inner">
+      <div class="footer-top-grid">
+        <div class="footer-bio-col">
+          <div class="footer-status-row">
+            <span class="footer-status-dot" aria-hidden="true"></span>
+            <span data-i18n="footer.status">Suwon, South Korea · Ajou University (GKS)</span>
+          </div>
+          <p class="footer-tagline" data-i18n="footer.tagline">
+            Idea → Build → Launch. 24' GKS awardee with 5+ years in software, building AI products and thoughtful systems in South Korea.
+          </p>
+          <a href="mailto:455ahsankhan@gmail.com" class="footer-direct-email">
+            <span>455ahsankhan@gmail.com</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
 
+        <nav class="footer-nav-col" aria-label="Connect">
+          <span class="footer-col-label" data-i18n="footer.connect">Connect</span>
+          <a href="https://github.com/ahsann826" target="_blank" rel="noopener noreferrer" class="footer-nav-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/khanahsan826/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">LinkedIn ↗</a>
+          <a href="cv.html" target="_blank" rel="noopener noreferrer" class="footer-nav-link" data-i18n="footer.cv">Curriculum Vitae ↗</a>
+          <a href="tel:+821066513148" class="footer-nav-link">+82 10-6651-3148</a>
+        </nav>
+      </div>
+
+      <div class="footer-wordmark-wrap">
+        <div class="footer-display-name">Khan Ahsan</div>
+      </div>
+
+      <div class="footer-bottom-strip">
+        <div>© 2026 Khan Muhammad Ahsan</div>
+        <div><span class="ink-strong" id="visitor-counter">4219TH</span> <span data-i18n="footer.visitorLabel">visitor</span></div>
+        <a href="#top" class="footer-top-link" data-i18n="footer.top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

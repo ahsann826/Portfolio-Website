@@ -1,0 +1,92 @@
+<svg class="klanding-vector-svg klanding-cert-svg" viewBox="0 0 420 584" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Official K-Landing Challenge 2026 Excellence Award Certificate (상장) for Team Preplit, Khan Muhammad Ahsan">
+                <defs>
+                  <linearGradient id="certPaper" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fdfcf6"/>
+                    <stop offset="55%" stop-color="#faf7eb"/>
+                    <stop offset="100%" stop-color="#f4efe0"/>
+                  </linearGradient>
+                  <linearGradient id="certGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#dfb74f"/>
+                    <stop offset="50%" stop-color="#c39529"/>
+                    <stop offset="100%" stop-color="#dbb042"/>
+                  </linearGradient>
+                  <!-- Classic Korean certificate gold corner scroll knot -->
+                  <g id="certCornerKnot" fill="none" stroke="url(#certGold)" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22,74 L22,52 C22,35 35,22 52,22 L74,22" stroke-width="2.4"/>
+                    <path d="M28,74 L28,54 C28,39 39,28 54,28 L74,28" stroke-width="1.2"/>
+                    <path d="M25,62 C25,44 44,44 44,25" stroke-width="1.8"/>
+                    <path d="M32,56 C46,56 56,46 56,32" stroke-width="1.4"/>
+                    <path d="M22,52 C34,52 38,44 38,38 C38,32 46,28 52,22" stroke-width="1.6"/>
+                    <circle cx="38" cy="38" r="3" fill="url(#certGold)" stroke="none"/>
+                  </g>
+                </defs>
+
+                <!-- Paper background & crisp outer border -->
+                <rect x="2" y="2" width="416" height="580" fill="url(#certPaper)" stroke="#0f1f4d" stroke-width="3"/>
+
+                <!-- Four deep navy diploma-holder corners -->
+                <polygon points="3,3 54,3 3,54" fill="#0d225c"/>
+                <polygon points="417,3 366,3 417,54" fill="#0d225c"/>
+                <polygon points="3,581 54,581 3,530" fill="#0d225c"/>
+                <polygon points="417,581 366,581 417,530" fill="#0d225c"/>
+
+                <!-- Ornate double gold straight border segments -->
+                <g fill="none" stroke="url(#certGold)">
+                  <!-- Outer frame lines -->
+                  <line x1="74" y1="22" x2="346" y2="22" stroke-width="2.4"/>
+                  <line x1="74" y1="562" x2="346" y2="562" stroke-width="2.4"/>
+                  <line x1="22" y1="74" x2="22" y2="510" stroke-width="2.4"/>
+                  <line x1="398" y1="74" x2="398" y2="510" stroke-width="2.4"/>
+                  <!-- Inner hairline -->
+                  <line x1="74" y1="28" x2="346" y2="28" stroke-width="1.15"/>
+                  <line x1="74" y1="556" x2="346" y2="556" stroke-width="1.15"/>
+                  <line x1="28" y1="74" x2="28" y2="510" stroke-width="1.15"/>
+                  <line x1="392" y1="74" x2="392" y2="510" stroke-width="1.15"/>
+                </g>
+
+                <!-- Four symmetric ornate gold corners -->
+                <use href="#certCornerKnot"/>
+                <use href="#certCornerKnot" transform="translate(420,0) scale(-1,1)"/>
+                <use href="#certCornerKnot" transform="translate(0,584) scale(1,-1)"/>
+                <use href="#certCornerKnot" transform="translate(420,584) scale(-1,-1)"/>
+
+                <!-- Certificate Number -->
+                <text x="52" y="76" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="12" font-weight="600" fill="#1e2028" letter-spacing="0.02em">제2026-045호</text>
+
+                <!-- Main Title: 상 장 -->
+                <text x="210" y="142" text-anchor="middle" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="44" font-weight="700" fill="#111318" letter-spacing="0.48em" dx="10">상장</text>
+
+                <!-- Award Level: 우수상 -->
+                <text x="58" y="200" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="25" font-weight="700" fill="#111318" letter-spacing="0.06em">우수상</text>
+
+                <!-- Recipient Info (Right-aligned) -->
+                <text x="364" y="208" text-anchor="end" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="13.5" font-weight="600" fill="#181a22">팀 명 : Preplit</text>
+                <text x="364" y="232" text-anchor="end" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="13.5" font-weight="600" fill="#181a22">성 명 : Khan Muhammad Ahsan</text>
+
+                <!-- Citation Body -->
+                <g font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="15.4" font-weight="500" fill="#15171f">
+                  <text x="64" y="288" letter-spacing="0.02em">위 사람은 성균관대학교 창업지원단이</text>
+                  <text x="56" y="319" letter-spacing="0.015em">주최 · 주관하는 「K-랜딩 챌린지 프로그램</text>
+                  <text x="56" y="350" letter-spacing="0.01em">IR Demo day」에서 위와 같은 우수한 성적</text>
+                  <text x="56" y="381" letter-spacing="0.015em">을 거두었기에 이 상장을 수여합니다.</text>
+                </g>
+
+                <!-- Issue Date -->
+                <text x="210" y="438" text-anchor="middle" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="15" font-weight="500" fill="#181a22" letter-spacing="0.04em">2026년  12월  2일</text>
+
+                <!-- Issuer Signature Line -->
+                <text x="60" y="502" font-family="'Noto Serif KR', 'Batang', Georgia, serif" font-size="16" font-weight="700" fill="#111318" letter-spacing="0.03em">성균관대학교 창업지원단장  김 경 훈</text>
+
+                <!-- Traditional Red Official Seal (직인) -->
+                <g transform="translate(324, 468)">
+                  <rect x="0" y="0" width="46" height="46" fill="#fcfaf2" fill-opacity="0.65" stroke="#b92226" stroke-width="2.2"/>
+                  <rect x="3.5" y="3.5" width="39" height="39" fill="none" stroke="#b92226" stroke-width="0.9"/>
+                  <!-- Stylized seal-script grid strokes -->
+                  <g stroke="#b92226" stroke-width="1.45" fill="none" stroke-linecap="square">
+                    <path d="M8,9 H18 M13,9 V20 M9,14 H17 M8,20 H18"/>
+                    <path d="M23,9 H38 M26,9 V19 M34,9 V19 M23,14 H38 M26,19 H34"/>
+                    <path d="M8,26 H18 M10,26 V37 M16,26 V37 M10,31 H16 M8,37 H18"/>
+                    <path d="M23,26 H38 M30,26 V37 M25,31 H36 M23,37 H38"/>
+                  </g>
+                </g>
+              </svg>
