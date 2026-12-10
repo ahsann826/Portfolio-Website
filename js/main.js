@@ -16,10 +16,10 @@
 
   function getSpreadFactor() {
     const w = window.innerWidth;
-    if (w < 430) return 0.27;
-    if (w < 580) return 0.36;
-    if (w < 720) return 0.48;
-    if (w < 1024) return 0.70;
+    if (w < 430) return 0.19;
+    if (w < 580) return 0.28;
+    if (w < 720) return 0.42;
+    if (w < 1024) return 0.68;
     return 1;
   }
 

@@ -68,7 +68,7 @@
     "incheon.headline": "2026 인천 외국인 창업 경진대회",
     "incheon.plaque.top1": "인천 스타트업파크",
     "incheon.plaque.top2": "송도 · 2026",
-    "incheon.plaque.rank": "Top 10 파이널리스트",
+    "incheon.plaque.rank": "파이널리스트",
     "incheon.plaque.sub": "2026 인천 외국인 창업 경진대회(OASIS)에서 국내 우수 외국인 창업팀 Top 10으로 선정되었습니다.",
     "incheon.plaque.foot1": "TEAM PREPLIT · 인천",
     "incheon.venue.eyebrow": "장소 및 프로그램",

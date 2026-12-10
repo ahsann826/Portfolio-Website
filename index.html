@@ -877,19 +877,43 @@
             <!-- Left 5 cols: Top 10 Citation Card + Competition Spec Card -->
             <div class="bento-stack">
               <div class="bento-tile incheon-plaque-tile">
+                <svg class="incheon-architectural-svg" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <!-- Minimal geometric Songdo Startup Park & skyline wireframe -->
+                  <path d="M18 132 L18 52 L54 34 L54 132" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                  <path d="M54 68 L94 48 L94 132" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+                  <path d="M94 82 L138 22 L176 42 L176 132" stroke="rgba(165,216,255,0.42)" stroke-width="1.15"/>
+                  <path d="M138 22 L138 132" stroke="rgba(165,216,255,0.26)" stroke-width="1"/>
+                  <path d="M176 74 L208 58 L208 132" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                  <line x1="6" y1="132" x2="216" y2="132" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+                  <circle cx="138" cy="22" r="2.5" fill="#a5d8ff"/>
+                </svg>
+
                 <div class="incheon-plaque-top">
                   <span data-i18n="incheon.plaque.top1">INCHEON STARTUP PARK</span>
-                  <span data-i18n="incheon.plaque.top2">SONGDO · 2026</span>
+                  <span class="incheon-live-chip">
+                    <span class="incheon-live-dot" aria-hidden="true"></span>
+                    <span data-i18n="incheon.plaque.top2">SONGDO · 2026</span>
+                  </span>
                 </div>
-                <div>
-                  <div class="incheon-plaque-rank" data-i18n="incheon.plaque.rank">Top 10 Finalist</div>
+
+                <div class="incheon-hero-lockup">
+                  <div class="incheon-stat-row">
+                    <span class="incheon-plaque-num">TOP 10</span>
+                    <span class="incheon-plaque-rank" data-i18n="incheon.plaque.rank">Finalist</span>
+                  </div>
+                  <div class="incheon-precision-bar" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span class="is-dim"></span><span class="is-dim"></span>
+                  </div>
                   <p class="skku-plaque-sub" data-i18n="incheon.plaque.sub">
                     Recognized among the top international startup teams in South Korea at the Incheon Foreign Startup Competition (OASIS).
                   </p>
                 </div>
+
                 <div class="skku-plaque-footer">
-                  <span data-i18n="incheon.plaque.foot1">TEAM PREPLIT · INCHEON</span>
-                  <span>2026</span>
+                  <span data-i18n="incheon.plaque.foot1">TEAM PREPLIT · OASIS</span>
+                  <span>37.38° N · 126.64° E</span>
                 </div>
               </div>
 
@@ -995,95 +1019,45 @@
           </p>
 
           <div class="project-bento">
-            <!-- Left 7 cols: Bright Minimal Mobile + Desktop UI (exact Fragile left composition) -->
-            <div class="bento-tile col-7">
-              <div class="fragile-ui-stage">
-                <!-- Mobile Preview -->
-                <div class="device-card-light">
-                  <div class="device-brand-row">
-                    <span>Resumate</span>
-                    <span class="device-score-pill" id="ats-score-pill">94%</span>
-                  </div>
-                  <div class="device-dark-cta" data-i18n="resumate.cta">Analyze Resume</div>
-                  <div class="device-field-box">
-                    <span data-i18n="resumate.m1">Format Parse</span>
-                    <strong style="color:#047857;">100%</strong>
-                  </div>
-                  <div class="device-field-box">
-                    <span data-i18n="resumate.m2">Impact Metrics</span>
-                    <strong data-i18n="resumate.m2v">12 found</strong>
-                  </div>
-                  <div class="device-field-box">
-                    <span data-i18n="resumate.m3">Latency</span>
-                    <strong>1.1s</strong>
+            <!-- 2 Side-by-Side Razor-Sharp Dark Editorial Posters -->
+            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 dark-poster-tile" aria-label="Open Resumate AI">
+              <div class="poster-ticket-stack">
+                <div class="poster-white-ticket">LEXICAL<br/>EXTRACTION</div>
+                <div class="poster-white-ticket">SEMANTIC<br/>COSINE 0.94</div>
+              </div>
+              <div class="poster-emerald-card">
+                <div style="font-family:var(--font-mono); font-size:7px; opacity:0.75;">RESUMATE ENGINE</div>
+                <div class="poster-emerald-title" data-i18n="resumate.poster.title">Parsing CVs from Raw PDF to 96% ATS Match</div>
+                <div style="font-family:var(--font-mono); font-size:6.5px; opacity:0.7;">NEXT.JS · LLM EVAL</div>
+              </div>
+              <div class="poster-barcode-card">
+                <div class="poster-barcode-title">ATS VERIFIED</div>
+                <div class="poster-barcode-lines"></div>
+              </div>
+            </a>
+
+            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 dark-booklet-tile" aria-label="Resumate Spec Sheet">
+              <div class="booklet-spread">
+                <div class="booklet-kraft">
+                  <div style="font-family:var(--font-hand); font-size:18px; line-height:1;">Resumate</div>
+                  <div>
+                    <div>SCORE: 94/100</div>
+                    <div>TOKENS: 1,420</div>
+                    <div>PARSED: CLEAN</div>
                   </div>
                 </div>
-
-                <!-- Desktop Preview -->
-                <div class="device-card-light">
-                  <div class="device-brand-row">
-                    <span id="ats-role-label">Software Engineer Evaluation</span>
-                    <div class="ats-role-switcher">
-                      <button type="button" class="ats-mini-tab is-active" data-ats-role="swe">swe</button>
-                      <button type="button" class="ats-mini-tab" data-ats-role="ai">ai</button>
-                      <button type="button" class="ats-mini-tab" data-ats-role="pm">pm</button>
-                    </div>
+                <div class="booklet-white">
+                  <div>EVALUATION SPEC</div>
+                  <div class="booklet-mini-grid">
+                    <div class="booklet-mini-cell">LEXICAL</div>
+                    <div class="booklet-mini-cell">EMBED</div>
+                    <div class="booklet-mini-cell">IMPACT</div>
+                    <div class="booklet-mini-cell">FORMAT</div>
                   </div>
-                  <div class="device-dark-cta" id="ats-cta-bar">Semantic Match · 94 / 100 ATS Ready</div>
-                  <div class="device-field-box">
-                    <span id="ats-role-note">Strong quantified verbs, clean PDF structure &amp; pgvector/Next.js alignment.</span>
-                  </div>
-                  <div style="display:flex; flex-wrap:wrap; gap:5px;" id="ats-tags">
-                    <span class="mini-pastel-pill mint">NEXT.JS ✓</span>
-                    <span class="mini-pastel-pill mint">TYPESCRIPT ✓</span>
-                    <span class="mini-pastel-pill sky">REST APIS ✓</span>
-                    <span class="mini-pastel-pill lavender">VECTOR DB ✓</span>
-                  </div>
+                  <div style="opacity:0.55;">01 · 02 · 03 · 04</div>
                 </div>
               </div>
-            </div>
-
-            <!-- Right 5 cols: 2 Stacked Razor-Sharp Dark Editorial Posters (exact Fragile right composition) -->
-            <div class="bento-stack">
-              <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile dark-poster-tile" aria-label="Open Resumate AI">
-                <div class="poster-ticket-stack">
-                  <div class="poster-white-ticket">LEXICAL<br/>EXTRACTION</div>
-                  <div class="poster-white-ticket">SEMANTIC<br/>COSINE 0.94</div>
-                </div>
-                <div class="poster-emerald-card">
-                  <div style="font-family:var(--font-mono); font-size:7px; opacity:0.75;">RESUMATE ENGINE</div>
-                  <div class="poster-emerald-title" data-i18n="resumate.poster.title">Parsing CVs from Raw PDF to 96% ATS Match</div>
-                  <div style="font-family:var(--font-mono); font-size:6.5px; opacity:0.7;">NEXT.JS · LLM EVAL</div>
-                </div>
-                <div class="poster-barcode-card">
-                  <div class="poster-barcode-title">ATS VERIFIED</div>
-                  <div class="poster-barcode-lines"></div>
-                </div>
-              </a>
-
-              <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile dark-booklet-tile" aria-label="Resumate Spec Sheet">
-                <div class="booklet-spread">
-                  <div class="booklet-kraft">
-                    <div style="font-family:var(--font-hand); font-size:18px; line-height:1;">Resumate</div>
-                    <div>
-                      <div>SCORE: 94/100</div>
-                      <div>TOKENS: 1,420</div>
-                      <div>PARSED: CLEAN</div>
-                    </div>
-                  </div>
-                  <div class="booklet-white">
-                    <div>EVALUATION SPEC</div>
-                    <div class="booklet-mini-grid">
-                      <div class="booklet-mini-cell">LEXICAL</div>
-                      <div class="booklet-mini-cell">EMBED</div>
-                      <div class="booklet-mini-cell">IMPACT</div>
-                      <div class="booklet-mini-cell">FORMAT</div>
-                    </div>
-                    <div style="opacity:0.55;">01 · 02 · 03 · 04</div>
-                  </div>
-                </div>
-              </a>
-            </div>
+            </a>
           </div>
         </article>
 
