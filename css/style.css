@@ -1766,149 +1766,398 @@ html[lang="ko"] .footer-tagline {
   color: rgba(255, 255, 255, 0.56);
 }
 
-/* --- SHOWCASE 1C: INCHEON FOREIGN STARTUP COMPETITION 2026 (TOP 10 ARCHITECTURAL CARD) --- */
-.incheon-plaque-tile {
+/* --- SHOWCASE 1C: PREMIUM CLEAN AWARD CARD (INCHEON TOP 10) --- */
+.award-card {
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(circle at 92% 8%, rgba(148, 197, 255, 0.16) 0%, rgba(148, 197, 255, 0) 52%),
-    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
-    linear-gradient(160deg, #0b0d13 0%, #10141f 55%, #08090d 100%);
-  background-size: 100% 100%, 18px 18px, 100% 100%;
-  color: #f4f6fa;
-  padding: 26px 26px 22px;
+    radial-gradient(110% 85% at 100% 0%, rgba(130, 154, 200, 0.20) 0%, rgba(130, 154, 200, 0) 56%),
+    linear-gradient(165deg, #13161f 0%, #0b0d12 100%);
+  color: #f5f6f8;
+  padding: 28px 28px 24px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: stretch;
   justify-content: space-between;
-  gap: 18px;
-  min-height: 252px;
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 14px 36px rgba(9, 11, 18, 0.18);
+  gap: 24px;
+  min-height: 256px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 38px rgba(10, 12, 18, 0.14);
 }
 
-.incheon-architectural-svg {
-  position: absolute;
-  right: -12px;
-  bottom: 24px;
-  width: 210px;
-  height: 140px;
-  pointer-events: none;
-  opacity: 0.34;
-}
-
-.incheon-plaque-top {
-  position: relative;
-  z-index: 2;
-  width: 100%;
+.award-card-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.56);
+  gap: 12px;
 }
 
-.incheon-live-chip {
+.award-card-label {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.award-card-chip {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
+  gap: 7px;
+  padding: 5px 12px;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: rgba(255, 255, 255, 0.9);
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.08em;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.incheon-live-dot {
-  width: 5px;
-  height: 5px;
+.award-card-dot {
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  background: #a5d8ff;
-  box-shadow: 0 0 8px rgba(165, 216, 255, 0.85);
+  background: #8fd3a8;
+  box-shadow: 0 0 0 3px rgba(143, 211, 168, 0.16);
 }
 
-.incheon-hero-lockup {
-  position: relative;
-  z-index: 2;
-  width: 100%;
+.award-card-body {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
-.incheon-stat-row {
+.award-card-hero {
   display: flex;
   align-items: baseline;
-  gap: 12px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
-.incheon-plaque-num {
+.award-card-num {
   font-family: "Geist", "Inter", sans-serif;
-  font-size: clamp(42px, 4.4vw, 54px);
+  font-size: clamp(44px, 4.5vw, 58px);
   font-weight: 600;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.05em;
   line-height: 0.95;
-  background: linear-gradient(180deg, #ffffff 0%, #c8d3e6 78%, #8f9bb3 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #ffffff;
 }
 
-.incheon-plaque-rank {
+.award-card-rank {
   font-family: var(--font-sans);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 500;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.86);
-  padding: 4px 11px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.56);
 }
 
-.incheon-precision-bar {
+.award-card-desc {
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.56;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 380px;
+}
+
+.award-card-foot {
   display: flex;
   align-items: center;
-  gap: 5px;
-  margin-top: 2px;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.50);
 }
 
-.incheon-precision-bar span {
-  height: 3px;
-  flex: 1;
-  max-width: 22px;
-  border-radius: 9999px;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0.92), rgba(165, 216, 255, 0.72));
+/* --- RESUMATE: PREMIUM SCORE + EVALUATION BREAKDOWN CARDS --- */
+.rm-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 26px;
+  padding: 28px 30px 26px;
+  min-height: 308px;
+  border-radius: 16px;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
-.incheon-precision-bar span.is-dim {
-  background: rgba(255, 255, 255, 0.14);
+.rm-card:hover {
+  transform: translateY(-3px);
 }
 
-.incheon-plaque-tile .skku-plaque-sub {
-  position: relative;
-  z-index: 2;
-  color: rgba(255, 255, 255, 0.68);
+.rm-card-dark {
+  background:
+    radial-gradient(110% 80% at 0% 0%, rgba(130, 154, 200, 0.20) 0%, rgba(130, 154, 200, 0) 56%),
+    linear-gradient(165deg, #13161f 0%, #0b0d12 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 38px rgba(10, 12, 18, 0.14);
+}
+
+.rm-card-dark:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 24px 48px rgba(10, 12, 18, 0.22);
+}
+
+.rm-card-light {
+  background: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  color: #0e1018;
+  box-shadow: 0 8px 26px rgba(17, 17, 17, 0.045), 0 1px 2px rgba(17, 17, 17, 0.03);
+}
+
+.rm-card-light:hover {
+  border-color: rgba(17, 17, 17, 0.16);
+  box-shadow: 0 18px 42px rgba(17, 17, 17, 0.09), 0 2px 6px rgba(17, 17, 17, 0.04);
+}
+
+.rm-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rm-label {
+  font-family: var(--font-sans);
   font-size: 13px;
-  line-height: 1.52;
-  max-width: 340px;
-  margin-top: 2px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.62);
 }
 
-.incheon-plaque-tile .skku-plaque-footer {
+.rm-label-light {
+  color: #5a6075;
+}
+
+.rm-chip-dark,
+.rm-chip-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.rm-chip-dark {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.rm-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8fd3a8;
+  box-shadow: 0 0 0 3px rgba(143, 211, 168, 0.16);
+}
+
+.rm-chip-light {
+  background: #f3f4f7;
+  border: 1px solid rgba(17, 17, 17, 0.06);
+  color: #1c1f2b;
+}
+
+.rm-score-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.rm-ring {
   position: relative;
-  z-index: 2;
-  border-top-color: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.54);
+  width: 118px;
+  height: 118px;
+  flex-shrink: 0;
+}
+
+.rm-ring svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.rm-ring-value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.rm-ring-inner {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.rm-ring-inner strong {
+  font-family: "Geist", "Inter", sans-serif;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.rm-ring-inner small {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.rm-score-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.rm-title {
+  font-family: "Geist", "Inter", sans-serif;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.24;
+  color: #ffffff;
+}
+
+.rm-sub {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.52;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+.rm-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rm-tag {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 4px 11px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rm-foot-light {
+  justify-content: space-between;
+  border-top-color: rgba(17, 17, 17, 0.08);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: #5a6075;
+}
+
+.rm-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rm-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.rm-metric-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  color: #2c3142;
+}
+
+.rm-metric-top strong {
+  font-family: "Geist", "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #0e1018;
+  font-variant-numeric: tabular-nums;
+}
+
+.rm-bar {
+  height: 6px;
+  border-radius: 9999px;
+  background: #eef0f5;
+  overflow: hidden;
+}
+
+.rm-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #12151f 0%, #4b5a7a 100%);
+}
+
+@media (max-width: 720px) {
+  .award-card {
+    min-height: auto;
+    padding: 22px 20px 18px;
+    gap: 20px;
+  }
+
+  .award-card-num {
+    font-size: 42px;
+  }
+
+  .award-card-rank {
+    font-size: 15px;
+  }
+
+  .award-card-desc {
+    font-size: 14px;
+  }
+
+  .rm-card {
+    min-height: auto;
+    padding: 22px 20px;
+    gap: 20px;
+  }
+
+  .rm-score-row {
+    gap: 18px;
+  }
+
+  .rm-ring {
+    width: 96px;
+    height: 96px;
+  }
+
+  .rm-ring-inner strong {
+    font-size: 28px;
+  }
+
+  .rm-title {
+    font-size: 18px;
+  }
+
+  .rm-sub {
+    font-size: 13.5px;
+  }
 }
 
 .incheon-team-photo-tile {

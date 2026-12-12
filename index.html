@@ -786,44 +786,26 @@
           <div class="project-bento">
             <!-- Left 5 cols: Top 10 Citation Card + Competition Spec Card -->
             <div class="bento-stack">
-              <div class="bento-tile incheon-plaque-tile">
-                <svg class="incheon-architectural-svg" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <!-- Minimal geometric Songdo Startup Park & skyline wireframe -->
-                  <path d="M18 132 L18 52 L54 34 L54 132" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
-                  <path d="M54 68 L94 48 L94 132" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-                  <path d="M94 82 L138 22 L176 42 L176 132" stroke="rgba(165,216,255,0.42)" stroke-width="1.15"/>
-                  <path d="M138 22 L138 132" stroke="rgba(165,216,255,0.26)" stroke-width="1"/>
-                  <path d="M176 74 L208 58 L208 132" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
-                  <line x1="6" y1="132" x2="216" y2="132" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-                  <circle cx="138" cy="22" r="2.5" fill="#a5d8ff"/>
-                </svg>
-
-                <div class="incheon-plaque-top">
-                  <span data-i18n="incheon.plaque.top1">INCHEON STARTUP PARK</span>
-                  <span class="incheon-live-chip">
-                    <span class="incheon-live-dot" aria-hidden="true"></span>
-                    <span data-i18n="incheon.plaque.top2">SONGDO · 2026</span>
+              <div class="bento-tile award-card">
+                <div class="award-card-head">
+                  <span class="award-card-label" data-i18n="incheon.plaque.top1">Incheon Startup Park</span>
+                  <span class="award-card-chip">
+                    <span class="award-card-dot" aria-hidden="true"></span>
+                    <span data-i18n="incheon.plaque.top2">Songdo · 2026</span>
                   </span>
                 </div>
 
-                <div class="incheon-hero-lockup">
-                  <div class="incheon-stat-row">
-                    <span class="incheon-plaque-num">TOP 10</span>
-                    <span class="incheon-plaque-rank" data-i18n="incheon.plaque.rank">Finalist</span>
+                <div class="award-card-body">
+                  <div class="award-card-hero">
+                    <span class="award-card-num">Top 10</span>
+                    <span class="award-card-rank" data-i18n="incheon.plaque.rank">Finalist</span>
                   </div>
-                  <div class="incheon-precision-bar" aria-hidden="true">
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span class="is-dim"></span><span class="is-dim"></span>
-                  </div>
-                  <p class="skku-plaque-sub" data-i18n="incheon.plaque.sub">
-                    Recognized among the top international startup teams in South Korea at the Incheon Foreign Startup Competition (OASIS).
-                  </p>
+                  <p class="award-card-desc" data-i18n="incheon.plaque.sub">Recognized among the top international startup teams in South Korea at the Incheon Foreign Startup Competition (OASIS).</p>
                 </div>
 
-                <div class="skku-plaque-footer">
-                  <span data-i18n="incheon.plaque.foot1">TEAM PREPLIT · OASIS</span>
-                  <span>37.38° N · 126.64° E</span>
+                <div class="award-card-foot">
+                  <span data-i18n="incheon.plaque.foot1">Team Preplit · OASIS</span>
+                  <span data-i18n="incheon.plaque.foot2">Incheon, KR</span>
                 </div>
               </div>
 
@@ -929,43 +911,58 @@
           </p>
 
           <div class="project-bento">
-            <!-- 2 Side-by-Side Razor-Sharp Dark Editorial Posters -->
-            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 dark-poster-tile" aria-label="Open Resumate AI">
-              <div class="poster-ticket-stack">
-                <div class="poster-white-ticket">LEXICAL<br/>EXTRACTION</div>
-                <div class="poster-white-ticket">SEMANTIC<br/>COSINE 0.94</div>
+            <!-- Card A: Premium Dark ATS Score Card -->
+            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 rm-card rm-card-dark" aria-label="Open Resumate AI">
+              <div class="rm-head">
+                <span class="rm-label">Resumate Engine</span>
+                <span class="rm-chip-dark"><span class="rm-live-dot" aria-hidden="true"></span><span data-i18n="resumate.live">Live</span></span>
               </div>
-              <div class="poster-emerald-card">
-                <div style="font-family:var(--font-mono); font-size:7px; opacity:0.75;">RESUMATE ENGINE</div>
-                <div class="poster-emerald-title" data-i18n="resumate.poster.title">Parsing CVs from Raw PDF to 96% ATS Match</div>
-                <div style="font-family:var(--font-mono); font-size:6.5px; opacity:0.7;">NEXT.JS · LLM EVAL</div>
+
+              <div class="rm-score-row">
+                <div class="rm-ring" aria-hidden="true">
+                  <svg viewBox="0 0 120 120">
+                    <defs>
+                      <linearGradient id="rmRingGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="100%" stop-color="#9fb4d6"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="6.5"/>
+                    <circle cx="60" cy="60" r="52" fill="none" stroke="url(#rmRingGrad)" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="307 327" transform="rotate(-90 60 60)"/>
+                  </svg>
+                  <div class="rm-ring-value"><span class="rm-ring-inner"><strong>94</strong><small>/100</small></span></div>
+                </div>
+                <div class="rm-score-copy">
+                  <div class="rm-title" data-i18n="resumate.poster.title">Parsing CVs from Raw PDF to 96% ATS Match</div>
+                  <div class="rm-sub" data-i18n="resumate.cardSub">Resume and job description fit scoring with actionable feedback.</div>
+                </div>
               </div>
-              <div class="poster-barcode-card">
-                <div class="poster-barcode-title">ATS VERIFIED</div>
-                <div class="poster-barcode-lines"></div>
+
+              <div class="rm-foot">
+                <span class="rm-tag">Next.js</span>
+                <span class="rm-tag">TypeScript</span>
+                <span class="rm-tag">LLM Eval</span>
+                <span class="rm-tag">pgvector</span>
               </div>
             </a>
 
-            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 dark-booklet-tile" aria-label="Resumate Spec Sheet">
-              <div class="booklet-spread">
-                <div class="booklet-kraft">
-                  <div style="font-family:var(--font-hand); font-size:18px; line-height:1;">Resumate</div>
-                  <div>
-                    <div>SCORE: 94/100</div>
-                    <div>TOKENS: 1,420</div>
-                    <div>PARSED: CLEAN</div>
-                  </div>
-                </div>
-                <div class="booklet-white">
-                  <div>EVALUATION SPEC</div>
-                  <div class="booklet-mini-grid">
-                    <div class="booklet-mini-cell">LEXICAL</div>
-                    <div class="booklet-mini-cell">EMBED</div>
-                    <div class="booklet-mini-cell">IMPACT</div>
-                    <div class="booklet-mini-cell">FORMAT</div>
-                  </div>
-                  <div style="opacity:0.55;">01 · 02 · 03 · 04</div>
-                </div>
+            <!-- Card B: Clean White Evaluation Breakdown Card -->
+            <a href="https://resumate-ai-lake.vercel.app" target="_blank" rel="noopener noreferrer" class="bento-tile col-6 rm-card rm-card-light" aria-label="Resumate evaluation breakdown">
+              <div class="rm-head">
+                <span class="rm-label rm-label-light" data-i18n="resumate.breakdown">Evaluation Breakdown</span>
+                <span class="rm-chip-light" data-i18n="resumate.atsReady">ATS Ready</span>
+              </div>
+
+              <div class="rm-metrics">
+                <div class="rm-metric"><div class="rm-metric-top"><span data-i18n="resumate.k1">Lexical match</span><strong>96</strong></div><div class="rm-bar"><i style="width:96%"></i></div></div>
+                <div class="rm-metric"><div class="rm-metric-top"><span data-i18n="resumate.k2">Semantic fit</span><strong>94</strong></div><div class="rm-bar"><i style="width:94%"></i></div></div>
+                <div class="rm-metric"><div class="rm-metric-top"><span data-i18n="resumate.k3">Impact metrics</span><strong>91</strong></div><div class="rm-bar"><i style="width:91%"></i></div></div>
+                <div class="rm-metric"><div class="rm-metric-top"><span data-i18n="resumate.k4">Format parse</span><strong>100</strong></div><div class="rm-bar"><i style="width:100%"></i></div></div>
+              </div>
+
+              <div class="rm-foot rm-foot-light">
+                <span>resumate-ai-lake.vercel.app</span>
+                <span aria-hidden="true">↗</span>
               </div>
             </a>
           </div>
