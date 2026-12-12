@@ -2160,6 +2160,63 @@ html[lang="ko"] .footer-tagline {
   }
 }
 
+/* --- STUDIO SHOWCASE ARTWORK TILES (INCHEON + RESUMATE AI) --- */
+.showcase-art-tile {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  display: block;
+}
+
+.showcase-art-tile img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.showcase-art-tile:hover img {
+  transform: scale(1.022);
+}
+
+.incheon-art-tile {
+  background: #e9eff6;
+  min-height: 480px;
+}
+
+.incheon-art-tile img {
+  max-height: 520px;
+}
+
+.resumate-app-tile {
+  background: #0b1024;
+  aspect-ratio: 73 / 51;
+}
+
+.resumate-doc-tile {
+  background: #eff4f5;
+  height: 100%;
+}
+
+@media (max-width: 960px) {
+  .incheon-art-tile {
+    min-height: auto;
+    aspect-ratio: 56 / 54;
+  }
+
+  .incheon-art-tile img {
+    max-height: none;
+  }
+
+  .resumate-doc-tile {
+    height: auto;
+    aspect-ratio: 54 / 51;
+  }
+}
+
 .incheon-team-photo-tile {
   background: #e9eff0;
   padding: 0;
@@ -2188,7 +2245,8 @@ html[lang="ko"] .footer-tagline {
   .preplit-hero-tile,
   .preplit-juno-tile,
   .skku-award-photo-tile,
-  .incheon-team-photo-tile {
+  
+.incheon-team-photo-tile {
     min-height: 300px;
   }
 }
@@ -3280,7 +3338,8 @@ html[lang="ko"] .footer-tagline {
   }
 
   .skku-award-photo-tile,
-  .incheon-team-photo-tile {
+  
+.incheon-team-photo-tile {
     min-height: 340px;
   }
 
@@ -3594,7 +3653,8 @@ html[lang="ko"] .footer-tagline {
   }
 
   .skku-award-photo-tile,
-  .incheon-team-photo-tile {
+  
+.incheon-team-photo-tile {
     min-height: 260px;
   }
 
