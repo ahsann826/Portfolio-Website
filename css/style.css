@@ -2191,9 +2191,14 @@ html[lang="ko"] .footer-tagline {
   max-height: 520px;
 }
 
-.resumate-pair-tile {
-  background: #0a0b0f;
-  aspect-ratio: 62 / 48;
+.resumate-brand-tile {
+  background: #050507;
+  height: 100%;
+}
+
+.resumate-screens-tile {
+  background: #ececef;
+  aspect-ratio: 76 / 48;
 }
 
 @media (max-width: 960px) {
@@ -2204,6 +2209,11 @@ html[lang="ko"] .footer-tagline {
 
   .incheon-art-tile img {
     max-height: none;
+  }
+
+  .resumate-brand-tile {
+    height: auto;
+    aspect-ratio: 54 / 48;
   }
 }
 
